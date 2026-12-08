@@ -2,9 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quran App Naming Survey</title>
-<link rel="artifact-thumbnail" href="thumb.png">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#58CC02">
+<title>Name our Quran app: 3-minute survey</title>
+<meta property="og:title" content="Help name a Quran Arabic app">
+<meta property="og:description" content="A 3-minute survey. Pick the names you like best and least.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Noto+Naskh+Arabic&display=swap" rel="stylesheet">
@@ -15,524 +17,312 @@
 </style>
 
 <style>
-/* VOICE everyday: the app's own lesson screens, gamified and friendly
-   IDEA a lesson in the Quranic Arabic app previewer: progress bar, 3D choice tiles, spring feedback
-   PICTURE two 3D name tiles side by side, the chosen one flashing blue before the next pair springs in
-   COLOUR app tokens: white surfaces, green CTA, blue selection, orange count pill; app dark theme
-   TYPE Nunito 600-900 only
-   LAYOUT one app-width column (560px) for the survey; owner views widen to 1100px */
-:root{--green:#58CC02;--green-dk:#58A700;--blue:#1CB0F6;--blue-dk:#0095CC;--orange:#FF9600;--orange-dk:#E08600;--red:#FF4B4B;--red-dk:#EA2B2B;--green-lt:#D7FFB8;--blue-lt:#DDF4FF;--red-lt:#FFD8D8;--surf1:#ffffff;--surf2:#ffffff;--surf3:#f5f5f5;--surf-shadow:#E5E5E5;--text:#3C3C3C;--muted:#AFAFAF;--sub:#777777;--border:#E5E5E5;--bg:#FAFAFA;--path-bg:#235390;--blue-tx:#0095CC;--green-tx:#58A700;color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--green-lt:#0d2b06;--blue-lt:#062033;--red-lt:#2b0808;--surf1:#0f1923;--surf2:#19293a;--surf3:#1e3245;--surf-shadow:#0a131c;--text:#FFFFFF;--muted:#7a9ab0;--sub:#9fb6c7;--border:#2b3d4a;--bg:#0f1923;--path-bg:#131f2e;--blue-tx:#7ad4f9;--green-tx:#7aeb3a;color-scheme:dark}}
-[data-theme=dark]{--green-lt:#0d2b06;--blue-lt:#062033;--red-lt:#2b0808;--surf1:#0f1923;--surf2:#19293a;--surf3:#1e3245;--surf-shadow:#0a131c;--text:#FFFFFF;--muted:#7a9ab0;--sub:#9fb6c7;--border:#2b3d4a;--bg:#0f1923;--path-bg:#131f2e;--blue-tx:#7ad4f9;--green-tx:#7aeb3a;color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
+:root{--green:#58CC02;--green-dk:#58A700;--blue:#1CB0F6;--blue-dk:#0095CC;--orange:#FF9600;--orange-dk:#E08600;--red:#FF4B4B;--red-dk:#EA2B2B;--green-lt:#D7FFB8;--blue-lt:#DDF4FF;--red-lt:#FFD8D8;--surf1:#ffffff;--surf2:#ffffff;--surf3:#f5f5f5;--surf-shadow:#E5E5E5;--text:#3C3C3C;--muted:#AFAFAF;--sub:#777777;--border:#E5E5E5;--bg:#FAFAFA;--blue-tx:#0095CC;--green-tx:#58A700;--red-tx:#EA2B2B}
+@media (prefers-color-scheme:dark){:root{--green-lt:#0d2b06;--blue-lt:#062033;--red-lt:#2b0808;--surf1:#0f1923;--surf2:#19293a;--surf3:#1e3245;--surf-shadow:#0a131c;--text:#FFFFFF;--muted:#7a9ab0;--sub:#9fb6c7;--border:#2b3d4a;--bg:#0f1923;--blue-tx:#7ad4f9;--green-tx:#7aeb3a;--red-tx:#ff8a8a;color-scheme:dark}}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
-body{margin:0;background:var(--bg);color:var(--text);font:700 15px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:700 16px/1.45 Nunito,system-ui,sans-serif;overflow-x:clip}
 button,input,textarea{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-.app{max-width:560px;margin:0 auto;padding:0 16px 40px}
-.wide{max-width:1100px;margin:0 auto;padding:0 16px 40px}
-h1,h2,h3{margin:0;font-weight:900;line-height:1.2}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:14px 22px;border:none;border-radius:16px;font-size:17px;font-weight:900;text-transform:uppercase;letter-spacing:.4px;cursor:pointer;color:#fff;background:var(--green);box-shadow:0 4px 0 var(--green-dk);transition:transform 80ms ease,box-shadow 80ms ease}
+.wrap{max-width:480px;margin:0 auto;padding:0 16px}
+h1,h2{margin:0;font-weight:900;line-height:1.2}
+.top{position:sticky;top:0;z-index:20;background:var(--surf1);border-bottom:2px solid var(--border);padding-top:env(safe-area-inset-top)}
+.top .wrap{display:flex;align-items:center;gap:12px;height:56px}
+.ico{flex:none;width:44px;height:44px;border-radius:14px;border:2.5px solid var(--border);background:var(--surf2);box-shadow:0 3px 0 var(--surf-shadow);display:grid;place-items:center;cursor:pointer;color:var(--sub)}
+.ico:active{transform:translateY(3px);box-shadow:0 0 0 var(--surf-shadow)}
+.ico:disabled{opacity:.3;cursor:default}
+.prog{flex:1;height:14px;border-radius:8px;background:var(--surf3);overflow:hidden}
+.prog s{display:block;height:100%;width:0;border-radius:8px;background:var(--green);transition:width 600ms cubic-bezier(.34,1.56,.64,1)}
+.pill{flex:none;padding:4px 11px;border-radius:30px;background:var(--orange);box-shadow:0 3px 0 var(--orange-dk);color:#fff;font-size:13px;font-weight:900;font-variant-numeric:tabular-nums}
+main{padding:18px 0 calc(110px + env(safe-area-inset-bottom))}
+.st{display:none}.st.on{display:block;animation:in 350ms cubic-bezier(.34,1.56,.64,1)}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.kick{font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:.5px;color:var(--blue-tx);margin-bottom:6px}
+.ttl{font-size:22px}
+.sub{font-size:15px;color:var(--sub);margin:6px 0 16px}
+.sub b{color:var(--text)}
+.lbl{font-size:16px;font-weight:900;margin:22px 0 10px}
+.lbl small{display:block;font-size:13px;color:var(--sub);font-weight:700}
+.steps{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.steps li{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:16px;background:var(--surf2);border:2.5px solid var(--border)}
+.steps li b{flex:none;width:28px;height:28px;border-radius:50%;background:var(--blue-lt);color:var(--blue-tx);display:grid;place-items:center;font-size:14px}
+.steps li span{font-size:15px}.steps strong{font-weight:900}
+.note{margin:16px 0 0;padding:12px 14px;border-radius:16px;background:var(--surf3);font-size:13px;color:var(--sub)}
+/* options (tiles) */
+.opts{display:grid;gap:10px}
+.opts.wrapx{display:flex;flex-wrap:wrap}
+.opt{min-height:50px;padding:11px 14px;border-radius:16px;border:2.5px solid var(--border);background:var(--surf2);box-shadow:0 4px 0 var(--surf-shadow);cursor:pointer;font-weight:800;text-align:left;transition:transform 80ms ease,box-shadow 80ms ease}
+.opt:active{transform:translateY(4px);box-shadow:0 0 0 var(--surf-shadow)}
+.opt[aria-pressed=true]{background:var(--blue-lt);border-color:var(--blue);color:var(--blue-tx);box-shadow:0 4px 0 var(--blue)}
+.ease{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ease .opt{text-align:center;padding:10px 6px}
+/* bare name block */
+.nmb{display:flex;align-items:center;gap:10px}
+.nmb .tx{flex:1;display:flex;flex-direction:column}
+.nmb .arw{font-family:var(--font-ar);font-weight:400;font-size:30px;line-height:1.7;direction:rtl;text-align:left}
+.nmb .lat{font-size:20px;font-weight:900;line-height:1.15;overflow-wrap:anywhere}
+.nmb .say{font-size:12px;color:var(--muted);font-weight:700}
+.spk{flex:none;width:40px;height:40px;border-radius:12px;border:2px solid var(--border);background:var(--surf3);display:grid;place-items:center;cursor:pointer;color:var(--blue-tx)}
+.spk:active{transform:translateY(2px)}
+.hero{padding:18px;border-radius:22px;border:2.5px solid var(--border);background:var(--surf2);box-shadow:0 5px 0 var(--surf-shadow);margin-bottom:6px}
+.hero .arw{font-size:44px;text-align:center}
+.hero .lat{font-size:26px;text-align:center}
+.hero .say{text-align:center}
+.hero .nmb{flex-direction:column}
+.hero .tx{align-items:center}
+/* best/worst cards */
+.q{font-size:20px}
+.legend{display:flex;gap:14px;font-size:13px;color:var(--sub);margin:4px 0 14px}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.cards{display:grid;gap:12px}
+.nc{border-radius:20px;border:2.5px solid var(--border);background:var(--surf2);box-shadow:0 4px 0 var(--surf-shadow);padding:10px 10px 10px 14px;transition:background 120ms,border-color 120ms}
+.nc.best{background:var(--green-lt);border-color:var(--green);box-shadow:0 4px 0 var(--green-dk)}
+.nc.worst{background:var(--red-lt);border-color:var(--red);box-shadow:0 4px 0 var(--red-dk)}
+.nc .row{display:flex;align-items:center;gap:8px}
+.nc .nmb{flex:1}
+.vote{flex:none;display:flex;gap:8px}
+.vb{width:52px;height:52px;border-radius:14px;border:2.5px solid var(--border);background:var(--surf1);box-shadow:0 3px 0 var(--surf-shadow);display:grid;place-items:center;cursor:pointer;transition:transform 80ms ease,box-shadow 80ms ease}
+.vb:active{transform:translateY(3px);box-shadow:0 0 0 var(--surf-shadow)}
+.vb svg{width:24px;height:24px}
+.vb.up{color:var(--green-tx)}.vb.dn{color:var(--red-tx)}
+.vb.up[aria-pressed=true]{background:var(--green);border-color:var(--green-dk);box-shadow:0 3px 0 var(--green-dk);color:#fff}
+.vb.dn[aria-pressed=true]{background:var(--red);border-color:var(--red-dk);box-shadow:0 3px 0 var(--red-dk);color:#fff}
+.more{margin-top:4px;background:none;border:none;padding:6px 0;color:var(--blue-tx);font-size:13px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:4px}
+.det{margin-top:6px;padding-top:10px;border-top:2px dashed var(--border);display:grid;gap:8px;font-size:13px;color:var(--sub);font-weight:700;line-height:1.45}
+.det .mn{color:var(--text);font-size:15px;font-weight:800}
+.det .k{display:block;font-size:10.5px;font-weight:900;text-transform:uppercase;letter-spacing:.4px;color:var(--muted)}
+.det .ra{display:flex;gap:6px;direction:rtl;justify-content:flex-end;margin:3px 0}
+.det .ra span{font-family:var(--font-ar);font-weight:400;font-size:22px;line-height:1.5;color:var(--blue-tx);background:var(--blue-lt);border-radius:10px;min-width:34px;text-align:center;padding:0 6px}
+.det .va{display:block;font-family:var(--font-ar);font-weight:400;font-size:22px;line-height:1.9;color:var(--text);direction:rtl;text-align:right}
+.det .ve{font-style:italic}
+textarea,input[type=text]{width:100%;font-size:16px;font-weight:700;padding:12px 14px;border-radius:16px;border:2.5px solid var(--border);background:var(--surf3)}
+textarea{min-height:96px;resize:vertical}
+textarea:focus,input[type=text]:focus{border-color:var(--blue);outline:none}
+.err{color:var(--red-tx);font-size:14px;min-height:1.4em;margin-top:8px}
+.rank{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.rank li{display:flex;gap:12px;align-items:center;padding:10px 14px;border-radius:16px;border:2.5px solid var(--border);background:var(--surf2)}
+.rank li b{flex:none;width:28px;height:28px;border-radius:50%;background:var(--green-lt);color:var(--green-tx);display:grid;place-items:center;font-size:13px}
+.rank li span{flex:1}
+.rank li i{font-style:normal;font-family:var(--font-ar);font-size:24px;line-height:1.7;color:var(--sub)}
+.done{text-align:center;padding:24px 16px;border-radius:22px;background:var(--green-lt);border:2.5px solid var(--green);box-shadow:0 5px 0 var(--green-dk);animation:pop 600ms cubic-bezier(.34,1.56,.64,1)}
+.done h2{color:var(--green-tx);font-size:24px}
+.done p{margin:6px 0 0}
+@keyframes pop{from{transform:scale(.6) rotate(-6deg);opacity:0}to{transform:none;opacity:1}}
+/* bottom action bar */
+.act{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surf1);border-top:2px solid var(--border);padding:12px 0 calc(12px + env(safe-area-inset-bottom))}
+.act .wrap{display:flex;gap:10px}
+.btn{flex:1;display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 18px;border:none;border-radius:16px;font-size:17px;font-weight:900;text-transform:uppercase;letter-spacing:.4px;cursor:pointer;color:#fff;background:var(--green);box-shadow:0 4px 0 var(--green-dk);transition:transform 80ms ease,box-shadow 80ms ease}
 .btn:active{transform:translateY(4px);box-shadow:0 0 0 var(--green-dk)}
-.btn.out{background:var(--surf2);color:var(--blue-tx);box-shadow:0 4px 0 var(--surf-shadow);border:2.5px solid var(--border)}
-.btn.out:active{box-shadow:0 0 0 var(--surf-shadow)}
-.btn.full{width:100%}
+.btn:disabled{background:var(--surf3);color:var(--muted);box-shadow:0 4px 0 var(--surf-shadow);cursor:default}
+.btn:disabled:active{transform:none}
+.btn.ghost{flex:none;background:var(--surf2);color:var(--sub);border:2.5px solid var(--border);box-shadow:0 4px 0 var(--surf-shadow)}
+.toast{position:fixed;left:50%;top:calc(70px + env(safe-area-inset-top));transform:translate(-50%,-10px);opacity:0;z-index:40;padding:8px 14px;border-radius:14px;background:var(--orange);box-shadow:0 3px 0 var(--orange-dk);color:#fff;font-size:14px;font-weight:900;transition:opacity 200ms ease,transform 200ms ease;pointer-events:none;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-
-<style>
-.top{position:sticky;top:0;z-index:20;background:var(--surf1);border-bottom:2px solid var(--border)}
-.top .bar{display:flex;align-items:center;gap:12px;height:64px}
-.prog{flex:1;height:16px;border-radius:8px;background:var(--surf3);overflow:hidden}
-.prog s{display:block;height:100%;width:0;border-radius:8px;background:var(--green);box-shadow:inset 0 -4px 0 rgba(0,0,0,.08);transition:width 600ms cubic-bezier(.34,1.56,.64,1)}
-.pill{flex:none;padding:5px 12px;border-radius:30px;background:var(--orange);box-shadow:0 3px 0 var(--orange-dk);color:#fff;font-size:14px;font-weight:900;font-variant-numeric:tabular-nums}
-.ico{flex:none;width:44px;height:44px;border-radius:14px;border:2.5px solid var(--border);background:var(--surf2);box-shadow:0 3px 0 var(--surf-shadow);display:grid;place-items:center;cursor:pointer;color:var(--sub)}
-.ico:active{transform:translateY(3px);box-shadow:0 0 0 var(--surf-shadow)}
-.ico:disabled{opacity:.35;cursor:default}
-.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 0}
-.tabs a{flex:none;padding:8px 14px;border-radius:12px;text-decoration:none;color:var(--sub);font-weight:900;font-size:14px;border:2px solid transparent}
-.tabs a[aria-current=page]{color:var(--blue-tx);background:var(--blue-lt);border-color:var(--blue)}
-</style>
-<div class="top">
-<div class="tabs wide" id="nav" hidden>
-<a href="#survey" data-v="survey">Survey</a><a href="#names" data-v="names">All names</a><a href="#method" data-v="method">How we chose</a><a href="#results" data-v="results">Results</a><a href="#manage" data-v="manage">Manage list</a><a href="#hidden" data-v="hidden">Hidden list <span id="hidN"></span></a>
-</div>
-<div class="app bar" id="tbar">
+<header class="top"><div class="wrap">
+<button class="ico" type="button" id="back" aria-label="Back" disabled><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
 <div class="prog" aria-hidden="true"><s id="pf"></s></div>
-<span class="pill" id="pill">0 / 0</span>
-<button class="ico" type="button" id="undo" title="Undo last pick" aria-label="Undo last pick" disabled><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 010 11H11"/></svg></button>
-</div>
-</div>
+<span class="pill" id="pill">0%</span>
+</div></header>
 
-<style>
-.view{display:none}.view.on{display:block}
-.stage{display:none}.stage.on{display:block;animation:in 350ms cubic-bezier(.34,1.56,.64,1)}
-@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.ttl{font-size:22px;margin-top:26px}
-.sub{font-size:15px;color:var(--sub);margin:6px 0 18px}
-.lbl{font-size:15px;font-weight:900;margin:20px 0 10px}
-.tiles{display:flex;flex-wrap:wrap;gap:10px}
-.tile{min-height:46px;padding:10px 14px;border-radius:16px;border:2.5px solid var(--border);background:var(--surf2);box-shadow:0 4px 0 var(--surf-shadow);cursor:pointer;font-weight:800;transition:transform 80ms ease,box-shadow 80ms ease}
-.tile:active{transform:translateY(4px);box-shadow:0 0 0 var(--surf-shadow)}
-.tile[aria-pressed=true]{background:var(--blue-lt);border-color:var(--blue);color:var(--blue-tx);box-shadow:0 4px 0 var(--blue)}
-.info{margin:18px 0 0;padding:14px 16px;border-radius:16px;background:var(--surf3);font-size:14px;color:var(--sub)}
-.err{color:var(--red);font-size:14px;margin-top:10px;min-height:1.5em}
-.foot{margin-top:28px}
-</style>
-<style>
-.duel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:6px}
-.card{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:250px;padding:22px 12px 20px;border-radius:22px;border:2.5px solid var(--border);background:var(--surf2);box-shadow:0 5px 0 var(--surf-shadow);cursor:pointer;text-align:center;transition:transform 80ms ease,box-shadow 80ms ease,background 120ms,border-color 120ms}
-.card:active{transform:translateY(5px);box-shadow:0 0 0 var(--surf-shadow)}
-.card .arw{font-family:var(--font-ar);direction:rtl;font-weight:400;font-size:clamp(34px,9vw,48px);line-height:1.9;color:var(--text)}
-.card .nm{font-size:clamp(18px,4.6vw,22px);font-weight:900;line-height:1.15;overflow-wrap:anywhere}
-.card .nm.big{font-size:clamp(24px,6vw,32px)}
-.card .mn{font-size:15px;font-weight:800;color:var(--text);line-height:1.35}
-.card{justify-content:flex-start;text-align:center}
-.card .say{font-size:12px;font-weight:700;color:var(--muted);margin-top:-2px}
-.card .frm{font-size:12px;font-weight:700;color:var(--sub);line-height:1.45}
-.card .ctx{display:flex;flex-direction:column;gap:8px;width:100%;margin-top:auto;padding-top:10px;border-top:2px dashed var(--border)}
-.card .cx{display:block;font-size:12px;font-weight:700;color:var(--sub);line-height:1.45}
-.card .cxk{display:block;font-size:10.5px;font-weight:900;text-transform:uppercase;letter-spacing:.4px;color:var(--muted)}
-.card .ra{display:flex;justify-content:center;gap:6px;direction:rtl;margin:4px 0 2px}
-.card .ra span{font-family:var(--font-ar);font-weight:400;font-size:22px;line-height:1.5;color:var(--blue-tx);background:var(--blue-lt);border-radius:10px;min-width:34px;padding:0 6px}
-.card .rtt{display:block}
-.card .va{display:block;font-family:var(--font-ar);font-weight:400;font-size:22px;line-height:1.9;color:var(--text);direction:rtl;margin:2px 0}
-.card .ve{display:block;font-style:italic}
-.card .org{font-style:italic}
-.wcard{max-width:360px;margin:8px auto 0;cursor:default;min-height:0}
-.rf{display:block;margin-top:8px;font-size:12px;font-weight:800;color:var(--blue);line-height:1.5;letter-spacing:.2px}
-.rf .ra{font-family:var(--font-ar);font-weight:400;font-size:15px}
-.card .tag{position:absolute;top:10px;left:50%;transform:translateX(-50%);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.4px;color:var(--muted)}
-.card.sel{background:var(--blue-lt);border-color:var(--blue);box-shadow:0 5px 0 var(--blue)}
-.card.sel .nm,.card.sel .arw{color:var(--blue-tx)}
-.card.out{animation:out 210ms ease forwards}
-.card.enter{animation:enter 380ms cubic-bezier(.34,1.56,.64,1)}
-@keyframes out{to{opacity:0;transform:scale(.9)}}
-@keyframes enter{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:none}}
-.hint{font-size:13px;color:var(--muted);text-align:center;margin-top:16px}
-@media(max-width:400px){.card{min-height:190px;padding:20px 10px 16px}.card .mn{font-size:13px}}
-</style>
-<style>
-.win{margin-top:6px;padding:26px 16px;border-radius:22px;background:var(--green-lt);border:2.5px solid var(--green);box-shadow:0 5px 0 var(--green-dk);text-align:center;animation:pop 600ms cubic-bezier(.34,1.56,.64,1)}
-@keyframes pop{from{transform:scale(0) rotate(-8deg)}to{transform:none}}
-.win .k{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.4px;color:var(--green-tx)}
-.win .arw{font-family:var(--font-ar);direction:rtl;font-weight:400;font-size:56px;line-height:1.9;color:var(--green-tx)}
-.win .nm{font-size:28px;font-weight:900;color:var(--green-tx);margin:0 0 4px}
-.win .mn{font-size:15px;color:var(--text)}
-.rank{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.rank li{display:flex;gap:12px;align-items:center;padding:10px 14px;border-radius:16px;border:2.5px solid var(--border);background:var(--surf2)}
-.rank li b{flex:none;width:28px;height:28px;border-radius:50%;background:var(--surf3);display:grid;place-items:center;font-weight:900;font-size:13px;color:var(--sub)}
-.rank li span{flex:1}
-.rank li i{font-style:normal;font-family:var(--font-ar);direction:rtl;font-size:24px;line-height:1.9;color:var(--sub)}
-.rank li em{font-style:normal;font-size:13px;color:var(--muted);white-space:nowrap}
-textarea,input[type=text]{width:100%;font-size:16px;font-weight:700;padding:12px 14px;border-radius:16px;border:2.5px solid var(--border);background:var(--surf3)}
-textarea{min-height:88px;resize:vertical}
-textarea:focus,input[type=text]:focus{border-color:var(--blue);outline:none}
-.btns{display:grid;gap:12px;margin-top:22px}
-.fb{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:22px 20px 34px;border-radius:26px 26px 0 0;transform:translateY(110%);transition:transform 350ms cubic-bezier(.34,1.56,.64,1)}
-.fb.show{transform:none}
-.fb.ok{background:var(--green-lt);color:var(--green-tx)}
-.fb.no{background:var(--red-lt);color:var(--red)}
-.fb .app{display:flex;gap:12px;align-items:center;padding-bottom:0}
-.fb p{flex:1;margin:0;font-size:16px;font-weight:900}
-</style>
-<main>
-<section class="view on" id="v-survey"><div class="app">
+<main><div class="wrap">
 
-<div class="stage on" id="s-start">
-<h1 class="ttl">Help us name our Quran app</h1>
-<p class="sub">We're building an app that teaches the meaning of the Quran's Arabic to people who can recite it but don't understand it. You'll see two names at a time, with their meanings. Tap the one you'd rather see on the app. The other is replaced by the next name, until all <span id="total"></span> names have had a turn.</p>
-<div class="lbl">Your first language</div><div class="tiles" data-k="lang"></div>
-<div class="lbl">Where you live</div><div class="tiles" data-k="region"></div>
-<div class="lbl">Arabic script and you</div><div class="tiles" data-k="script"></div>
-<div class="info" id="saveInfo">About 10 minutes. Names come in a random order, and your progress is kept if you stop and come back.</div>
-<div class="err" id="err0"></div>
-<button class="btn full" type="button" id="go">Start</button>
-</div>
+<section class="st" id="s-intro">
+<div class="kick">3-minute survey</div>
+<h1 class="ttl">Help us name a new Quran app</h1>
+<p class="sub">We are choosing a name for a new app. There are no right answers. We want your honest first reaction.</p>
+<ol class="steps">
+<li><b>1</b><span>Guess what 2 app names mean</span></li>
+<li><b>2</b><span>Pick the <strong style="color:var(--green-tx)">best</strong> and <strong style="color:var(--red-tx)">worst</strong> name from small groups</span></li>
+<li><b>3</b><span>A few quick questions about you</span></li>
+</ol>
+<p class="note">Anonymous. No sign-in. Your answers are sent automatically when you finish.</p>
+</section>
 
-<div class="stage" id="s-duel">
-<h1 class="ttl">Which name do you prefer?</h1>
-<p class="sub">Tap the one you'd rather see on the app. The one you pick stays; the other is replaced.</p>
-<div class="duel"><button class="card" type="button" id="cA"></button><button class="card" type="button" id="cB"></button></div>
-<p class="hint">Keyboard: ← and → arrows. Undo with the arrow at the top.</p>
-</div>
+<section class="st" id="s-blind">
+<div class="kick" id="blindK">First impression</div>
+<div class="hero" id="blindName"></div>
+<div class="lbl">If an app was called <span id="blindN1"></span>, what would you expect it to help you do?</div>
+<div class="opts" id="blindDoes"></div>
+<div class="lbl">How easy is it to say?</div>
+<div class="ease" id="blindSay"></div>
+</section>
 
-<div class="stage" id="s-end">
-<h1 class="ttl">Lesson complete!</h1>
-<p class="sub">Every name has had its turn. Here's how your picks came out.</p>
-<div class="win" id="win"></div>
-<div class="lbl">Your top five</div>
-<ol class="rank" id="top5"></ol>
-<div class="lbl"><label for="why">What made your winner stand out?</label></div><textarea id="why" data-t="why"></textarea>
-<div class="lbl"><label for="veto">Did any name feel wrong, awkward or embarrassing? Which, and why?</label></div><textarea id="veto" data-t="veto"></textarea>
-<div class="lbl"><label for="suggest">A name of your own (optional)</label></div><input type="text" id="suggest" data-t="suggest" autocomplete="off">
-<div class="btns"><button class="btn full" type="button" id="submit">Submit answers</button><button class="btn out full" type="button" id="restart">Start over</button></div>
-<p class="info">Your picks were already sent when you finished. Press Submit to add your comments. Answers are anonymous.</p>
-</div>
-</div></section>
+<section class="st" id="s-md">
+<div class="kick" id="mdK">Group 1 of 10</div>
+<h2 class="q">Which is the <span style="color:var(--green-tx)">best</span> and the <span style="color:var(--red-tx)">worst</span> name for an app that teaches you to understand the Quran's Arabic?</h2>
+<div class="legend"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--green-tx)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v11M15 5.9L14 10h5.8a2 2 0 012 2.3l-1.4 7A2 2 0 0118.4 21H7V10l4-8a3 3 0 013 3.9z"/></svg>Best</span><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--red-tx)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M17 14V3M9 18.1L10 14H4.2a2 2 0 01-2-2.3l1.4-7A2 2 0 015.6 3H17v11l-4 8a3 3 0 01-3-3.9z"/></svg>Worst</span><span>Tap “What it means” if you want detail</span></div>
+<div class="cards" id="cards"></div>
+</section>
 
-<style>
-.ow{padding-top:24px}
-.ow h2{font-size:26px;margin-bottom:6px}
-.note{font-size:14px;color:var(--sub)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin:18px 0}
-.stat{border:2.5px solid var(--border);border-radius:18px;padding:14px;background:var(--surf2);box-shadow:0 4px 0 var(--surf-shadow)}
-.stat b{display:block;font-size:30px;font-weight:900;color:var(--blue-tx);line-height:1.1}
-.stat span{font-size:13px;color:var(--sub)}
-.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
-.filters input{max-width:300px}
-.ch{min-height:40px;padding:6px 12px;border-radius:14px;border:2.5px solid var(--border);background:var(--surf2);cursor:pointer;font-weight:800;font-size:14px}
-.ch[aria-pressed=true]{background:var(--blue-lt);border-color:var(--blue);color:var(--blue-tx)}
-.tw{overflow-x:auto;border:2.5px solid var(--border);border-radius:18px;background:var(--surf2)}
-table{width:100%;border-collapse:collapse;font-size:14px}
-th,td{text-align:left;padding:10px 12px;border-bottom:2px solid var(--border);vertical-align:top}
-th{font-size:11px;text-transform:uppercase;letter-spacing:.4px;color:var(--muted);font-weight:800;background:var(--surf3)}
-td.n{font-weight:900;white-space:nowrap}
-td.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.st{display:inline-block;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.3px;padding:3px 9px;border-radius:20px;white-space:nowrap}
-.sS{background:var(--green);color:#fff}.sR{background:var(--green-lt);color:var(--green-tx)}.sO{background:var(--blue-lt);color:var(--blue-tx)}.sC{background:var(--surf3);color:var(--sub)}.sG{background:var(--red-lt);color:var(--red)}.sX{border:2px solid var(--border);color:var(--muted)}
-.sc{display:flex;align-items:center;gap:8px;white-space:nowrap}
-.sc i{display:block;width:60px;height:8px;border-radius:8px;background:var(--surf3);overflow:hidden}
-.sc i s{display:block;height:100%;background:var(--green)}
-.mgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.mcard{border:2.5px solid var(--border);border-radius:22px;padding:20px;background:var(--surf2)}
-.mcard h3{font-size:18px;margin-bottom:10px}
-.mcard ol,.mcard ul{margin:0;padding-left:20px}.mcard li{margin-bottom:6px}
-.wrow{display:grid;grid-template-columns:9em minmax(0,1fr) 3em;gap:10px;align-items:center;margin:8px 0;font-size:14px}
-.wrow i{height:12px;border-radius:8px;background:var(--surf3);overflow:hidden}.wrow i s{display:block;height:100%;background:var(--orange)}
-.wrow em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
-.assoc{font-size:14px;margin:0 0 10px}.assoc b{color:var(--blue-tx)}
-@media(max-width:720px){.mgrid{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:2px solid var(--border)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 12px;text-align:right}.stack td::before{content:attr(data-l);color:var(--muted);font-size:12px;flex:none;text-align:left}}
-</style>
-<section class="view" id="v-names"><div class="wide ow">
-<h2>Every name we explored</h2>
-<p class="note">Only you, the owner, see this. Scores out of 100 use the weighted scorecard under "How we chose". Store data: Google Play (Pakistan) and App Store (US and Pakistan), 4–5 December 2026.</p>
-<div class="stats" id="stats"></div>
-<div class="filters"><input type="text" id="q" placeholder="Search a name, meaning or reason" aria-label="Search names"></div>
-<div class="filters" id="fStatus"></div>
-<div class="filters" id="fLane"></div>
-<p class="note" id="cnt2"></p>
-<div class="tw"><table class="stack"><thead><tr><th>Name</th><th>Meaning</th><th>Status</th><th>Score</th><th>Lane</th><th>Why</th></tr></thead><tbody id="tb"></tbody></table></div>
-</div></section>
+<section class="st" id="s-about">
+<div class="kick">About you</div>
+<h2 class="ttl">Almost done</h2>
+<div class="lbl">Your first language</div><div class="opts wrapx" data-k="lang"></div>
+<div class="lbl">Where you live</div><div class="opts wrapx" data-k="region"></div>
+<div class="lbl">How well do you understand Arabic?</div><div class="opts" data-k="level"></div>
+</section>
 
-<section class="view" id="v-method"><div class="wide ow">
-<h2>How we chose</h2>
-<p class="note" style="margin-bottom:18px">Only you see this. Respondents see every name with a neutral meaning and none of these scores.</p>
-<div class="mgrid">
-<div class="mcard"><h3>Three checks</h3><ol><li><b>No harmful or embarrassing meaning</b> in Urdu, Hindi, Bengali, Uzbek, Malay, Turkish, Arabic or English.</li><li><b>No established Quran-learning app with the same name.</b></li><li><b>No theological red line</b> an ordinary user would notice.</li></ol></div>
-<div class="mcard"><h3>Seven weighted criteria</h3><div id="wts"></div><p class="note">Each rated 1–5, converted to a score out of 100.</p></div>
-<div class="mcard"><h3>How the survey works</h3><ul><li>Every respondent sees every name, two at a time, in their own random order and on random sides.</li><li>The preferred name stays; the other is replaced until the list runs out.</li><li>Results combine everyone's picks into a win rate per name, plus how often each name was someone's overall winner.</li></ul></div>
-<div class="mcard"><h3>Lanes explored</h3><p style="margin:0" id="lanesTxt"></p></div>
-</div>
-</div></section>
+<section class="st" id="s-recall">
+<div class="kick">Memory check</div>
+<h2 class="ttl">Which names do you remember?</h2>
+<p class="sub">Without scrolling back, type any of the names you saw. Any spelling is fine, English or Arabic or Urdu script. Separate them with commas. Don't worry if you remember none.</p>
+<textarea id="recall" placeholder="e.g. name one, name two" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
+</section>
 
-<section class="view" id="v-results"><div class="wide ow">
-<h2>Survey results</h2>
-<p class="note" id="rnote">Only you see this. Win rate = rounds won ÷ rounds played, across all respondents.</p>
-<div class="stats" id="rstats"></div>
-<div class="filters" id="rLang"></div>
-<div class="mgrid" style="margin-bottom:16px"><div class="mcard"><h3>Overall winners</h3><div id="rWin"></div></div><div class="mcard"><h3>Who answered</h3><div id="rWho"></div></div></div>
-<div class="tw"><table class="stack"><thead><tr><th>Name</th><th>Win rate</th><th>Won</th><th>Played</th><th>Overall winner</th></tr></thead><tbody id="rtb"></tbody></table></div>
-<div class="mcard" style="margin-top:16px"><h3>In their words</h3><div id="rText"></div></div>
-<p style="margin-top:18px"><button class="btn out" id="copyAll" type="button">Copy all as CSV</button> <span id="copyMsg" class="note"></span></p>
-</div></section>
-<style>
-.mg-bar{position:sticky;top:0;z-index:5;background:var(--surf1);padding:12px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-bottom:2px solid var(--border);margin-bottom:12px}
-.mg-bar input{flex:1 1 220px;max-width:none}
-.mlist{display:grid;gap:8px}
-.mrow{border-radius:16px;border:2.5px solid var(--border);background:var(--surf2);box-shadow:0 3px 0 var(--surf-shadow)}
-.mhd{display:grid;grid-template-columns:30px minmax(0,1fr) auto 34px;gap:12px;align-items:center;padding:10px 12px 10px 14px}
-.mhd label{display:grid;place-items:center;cursor:pointer;min-height:40px}
-.mtog{width:34px;height:34px;border-radius:10px;border:2px solid var(--border);background:var(--surf2);cursor:pointer;font-weight:900;color:var(--sub);transition:transform 200ms cubic-bezier(.34,1.56,.64,1)}
-.mrow.open .mtog{transform:rotate(180deg)}
-.chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
-.cp{font-size:11px;font-weight:800;padding:2px 8px;border-radius:20px;white-space:nowrap;background:var(--surf3);color:var(--sub)}
-.cp.g{background:var(--green-lt);color:var(--green-tx)}.cp.o{background:#FFF1DC;color:#B86200}.cp.r{background:var(--red-lt);color:var(--red)}
-[data-theme=dark] .cp.o{background:#2b1d06;color:#FFB54A}
-.mdet{display:none;border-top:2px solid var(--border);padding:14px 16px 16px;gap:14px;grid-template-columns:repeat(auto-fit,minmax(15em,1fr))}
-.mrow.open .mdet{display:grid}
-.lsh{margin:22px 0 8px;padding:10px 14px;border-radius:14px;background:var(--green-lt);color:var(--green-tx);font-weight:900;font-size:16px;display:flex;justify-content:space-between;align-items:center}
-.lsh:first-child{margin-top:4px}
-.lsh.off{background:var(--surf3);color:var(--sub);margin-top:36px}
-.lsh span{font-size:13px;background:var(--surf2);color:var(--text);border-radius:20px;padding:2px 10px}
-.rgh{display:flex;align-items:baseline;gap:10px;margin:18px 4px 2px;padding-bottom:4px;border-bottom:2px solid var(--border)}
-.rgh:first-child{margin-top:4px}
-.rgh b{font-size:15px;font-weight:900;color:var(--blue-tx)}
-.rgh b[lang=ar]{font-family:var(--font-ar);font-weight:400;font-size:24px;line-height:1.6}
-.rgh span{font-size:13px;color:var(--sub);font-weight:700}
-.mbox h4{font-size:11px;text-transform:uppercase;letter-spacing:.4px;color:var(--muted);margin:0 0 6px;font-weight:800}
-.mbox p{margin:0 0 4px;font-size:13px;line-height:1.5}
-.mbox ul{margin:4px 0 0;padding-left:18px;font-size:13px;line-height:1.5}
-.sbar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 1.4em;gap:8px;align-items:center;font-size:12px;margin:3px 0}
-.sbar i{height:8px;border-radius:8px;background:var(--surf3);overflow:hidden}.sbar i s{display:block;height:100%;background:var(--blue)}
-.sbar em{font-style:normal;text-align:right;font-weight:800}
-.mrow input{width:24px;height:24px;accent-color:var(--green);cursor:pointer;margin:0}
-.mrow.off{background:var(--surf3);opacity:.62}
-.mrow.off .mn2{text-decoration:line-through}
-.mrow.dirty{border-color:var(--orange)}
-.mn2{font-weight:900;font-size:16px}
-.mn2 i{font-style:normal;font-family:var(--font-ar);font-weight:400;font-size:22px;line-height:1.6;direction:rtl;margin-left:8px;color:var(--sub)}
-.mm{font-size:13px;color:var(--sub);font-weight:700;line-height:1.4}
-.mm .rf{display:inline;margin:0 0 0 6px;font-size:12px}
-.mx{text-align:right;font-size:12px;color:var(--muted);font-weight:800;white-space:nowrap;line-height:1.5}
-.mx b{color:var(--text);font-size:14px}
-.savebar{position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--surf1);border-top:2.5px solid var(--border);padding:14px 20px 22px;transform:translateY(110%);transition:transform 350ms cubic-bezier(.34,1.56,.64,1)}
-.savebar.show{transform:none}
-.savebar .wide{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-.savebar p{flex:1;margin:0;font-weight:900}
-</style>
-<section class="view" id="v-manage"><div class="wide ow" style="padding-bottom:120px">
-<h2 id="mtitle">Manage the survey list</h2>
-<p class="note">Only you see this. Untick a name to hide it from respondents; tick it to bring it back. Changes go live when you press Save. People partway through keep the names they've already seen; hidden names are dropped from what's left of their list. Responses already given are kept.</p>
-<div class="stats" id="mstats"></div>
-<div class="mg-bar"><input type="text" id="mq" placeholder="Search name, meaning or reference" aria-label="Search names">
-<span id="mf"></span>
-<button type="button" class="ch" id="mAll">Tick shown rows</button><button type="button" class="ch" id="mNone">Untick shown rows</button></div>
-<div class="filters" id="mSort"></div>
-<p class="note" id="mkey" hidden>Store chips: apps of any kind with the word in their title, Islamic ones in brackets, from the first page of results (Play: Pakistan, 7 Dec; App Store: US, 7 Dec). Green = none, orange = 1–4, red = 5 or more in either store, which counts as crowded. Web chips: conflict = a Quran or Islamic-learning product, school or academy, or a major brand, already uses the name; check = other businesses use it; clear = nothing significant. Open a row with ⌄ for everything we found.</p>
-<p class="note" id="mcnt"></p>
-<div class="mlist" id="mlist"></div>
-</div></section>
-</main>
-<div class="savebar" id="savebar"><div class="wide"><p id="sbt"></p><button class="btn out" type="button" id="mUndo">Discard</button><button class="btn" type="button" id="mSave">Save</button></div></div>
+<section class="st" id="s-end">
+<div class="done"><h2>Thank you!</h2><p>Your picks are in.</p></div>
+<div class="lbl">Your favourites</div>
+<ol class="rank" id="mine"></ol>
+<div class="lbl">Why did you like your top pick? <small>Optional</small></div>
+<textarea data-t="why" placeholder="Sound, meaning, feeling…"></textarea>
+<div class="lbl">Did any name feel wrong for a Quran app? <small>Optional</small></div>
+<textarea data-t="reject" placeholder="Which one, and why"></textarea>
+<div class="lbl">Do you have a better name? <small>Optional</small></div>
+<input type="text" data-t="suggest" placeholder="Your suggestion">
+<div class="err" id="endErr"></div>
+</section>
 
-<div class="fb" id="fb" role="status"><div class="app"><p id="fbt"></p><button class="btn" type="button" id="fbx">Got it</button></div></div>
+</div></main>
+
+<div class="act"><div class="wrap">
+<button class="btn" type="button" id="next">Start</button>
+</div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
-{
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const S=[["Rehal", "The wooden stand that holds the Quran while you recite"], ["Fataha", "\"He opened\": the root of Fatiha, Fath and Miftah"], ["Idraak", "Comprehension: grasping something fully"], ["Qatra", "A drop: \"drop by drop, a river forms\""], ["Ajab", "Wondrous: \"a wondrous Quran\""], ["Mufassal", "Explained in detail"], ["Samajh", "Understanding (Urdu and Hindi)"], ["Basira", "Insight, inner sight"], ["Baab", "Door or gate; also a chapter"], ["Usul", "Roots, principles"], ["Kataba", "\"He wrote\": the root of kitab and maktab"], ["Shajra", "Tree; a family tree"], ["Qareeb", "Near: \"I am near\""], ["Mashq", "Practice"], ["Yusr", "Ease: \"with hardship comes ease\""], ["Mahfooz", "Preserved, kept safe"], ["Hikmah", "Wisdom"], ["Iqtarib", "\"Draw near\""], ["Rahma", "Mercy"], ["Burhan", "Clear proof"], ["Haqq", "Truth"], ["Bushra", "Glad tidings"], ["Rooh", "Spirit, soul"], ["Hakeem", "Wise"], ["Tibyan", "A clarification of all things"], ["La Rayb", "\"No doubt in it\""], ["Waseela", "A means, a way to reach something"], ["Hudhud", "The hoopoe bird that brought news to Prophet Sulaiman"], ["Ababeel", "The flocks of birds in Surah Al-Fil"], ["Kitab", "Book"], ["Basair", "Insights, eye-openers"], ["Basheer", "Bringer of glad tidings"], ["Tafseel", "Detailed explanation"], ["Azeem", "Great, magnificent"], ["Muhkam", "Precise, firmly made"], ["Wasi", "Vast, all-encompassing"], ["Dawam", "Constancy, continuing"], ["Aneeb", "One who turns back to God"], ["Tazkirah", "A reminder"], ["Nazeer", "A warner"], ["Muyasir", "One who makes things easy"], ["Aziz", "Mighty; dear"], ["Munib", "One who turns to God"], ["Hukm", "Judgment, wisdom"], ["Musaddiq", "Confirming"], ["Qawl", "Word, speech"], ["Wahy", "Revelation"], ["Tanzeel", "Revelation sent down"], ["Mukarrama", "Honoured"], ["Qarb", "Nearness"], ["Islah", "Reform, improvement"], ["Balagh", "The message, and delivering it"], ["Habl", "Rope: \"hold fast to the rope of Allah\""], ["Wird", "A daily recitation portion"], ["Qayyim", "Upright, straight"], ["Haqqul Yaqeen", "Certain truth"], ["Mutahhara", "Purified"], ["Muhaymin", "Guardian, watcher over"], ["Maknoon", "Well-guarded, hidden"], ["Fasl", "Decisive: the word that settles"], ["Marfua", "Exalted, raised high"], ["Mawiza", "Good counsel, admonition"], ["Munasiq", "Coordinator; one who arranges in order"], ["Aliyy", "Exalted, high"], ["Thaqil", "Weighty"], ["Musahil", "One who makes easy"], ["Islah-e-Quran", "Islah (reform, improvement) with the Quran"], ["Kalamullah", "The Word of Allah"], ["Al-Kitab", "The Book"], ["Dualingo", "Dua (prayer) + lingo (language)"], ["Sahl", "Easy"], ["Sahlah", "Easy (softer form)"], ["Wasl", "Connection"], ["Sila", "Bond, connection"], ["Lugha", "Language"], ["Fattah", "The Opener (a name of Allah)"], ["Hadi", "Guide"], ["Latif", "Gentle, subtle"], ["Rauf", "Kind, compassionate"], ["Munir", "Radiant, giving light"], ["Asaan", "Easy (Urdu)"], ["Roshni", "Light (Urdu)"], ["Samjho", "\"Understand!\" (Urdu)"], ["Rishta", "Bond, relationship (Urdu)"], ["Kholo", "\"Open!\" (Urdu)"], ["Noori", "Full of light"], ["Quranly", "Quran made into a brand"], ["Fahmi", "My understanding"], ["Lumin", "From lumen: light"], ["Rooted", "Firmly rooted (English)"], ["Root", "Root (English)"], ["Hayya alas Salah", "\"Come to prayer\", from the call to prayer"], ["Hasan", "Beautiful, good"], ["Tarseel", "Sending, transmission (Urdu)"], ["Warq", "Leaf, page"], ["Burq", "Lightning"], ["Rashada", "Right guidance"], ["Mustaqeem", "Straight"], ["Bashar", "Human being"], ["Miftah", "Key"], ["Iftah", "\"Open!\""], ["Thulathi", "Three-letter, as in an Arabic root"], ["Asl", "Root, origin"], ["Manba", "Source, spring"], ["Bunyad", "Foundation"], ["Jazr", "Root"], ["Qara'a", "\"He read\": the root of Quran"], ["Nawara", "\"It shone\": the root of Noor"], ["Darasa", "\"He studied\": the root of dars and madrasa"], ["Alima", "\"He knew\": the root of ilm and alim"], ["Jama'a", "\"He gathered\""], ["Rahama", "\"He had mercy\""], ["Istiqamah", "Steadfastness"], ["Riyaz", "Practice, discipline"], ["Dars", "Lesson"], ["Takrar", "Repetition"], ["Aadat", "Habit"], ["Manara", "Lighthouse, minaret"], ["Raahi", "Traveller (Urdu)"], ["Raah", "Path (Urdu and Persian)"], ["Raasta", "Road, way (Urdu)"], ["Musafir", "Traveller"], ["Safar", "Journey"], ["Rahbar", "Guide (Persian and Urdu)"], ["Rahnuma", "Guide (Urdu)"], ["Tariqa", "Way, method"], ["Sharia", "A path to water; Islamic law"], ["Najd", "Highland"], ["Aql", "Reason, intellect"], ["Fikr", "Thought"], ["Ghaur", "Deep reflection (Urdu)"], ["Marjan", "Coral"], ["Rasikh", "Firmly rooted in knowledge"], ["Bahr", "Sea, ocean"], ["Ameeq", "Deep"], ["Tahqiq", "Research, investigation"], ["Lu'lu", "Pearl"], ["Gehrai", "Depth (Urdu)"], ["Ghawwas", "Diver"], ["Tilawat", "Recitation of the Quran: the Urdu word every reader uses"], ["Yaqrau", "\"He is reading\""], ["Li-Naqra", "\"So that we may read\""], ["Tadaruj", "Progression: moving up step by step"], ["Tadreej", "Gradual: the Urdu word in \"ba-tadreej\" (step by step)"], ["Daraja", "Level, grade: the Urdu \"darja\" (class) everyone knows"], ["Darajat", "Ranks, levels"], ["Madarij", "Ascending steps, stages"]];
-const C=[["Rehal", "The wooden stand that holds the Quran while you recite", "ys", "S", 84, "The X-shaped stand every child learned to recite from; only a tiny Quran-reader app shares the name"], ["Fataha", "\"He opened\": the root of Fatiha, Fath and Miftah", "ro", "S", 84, "Root ف ت ح: users already know Fatiha, Fath, Miftah; no app has the name; may be heard as \"Fateha\""], ["Idraak", "Comprehension: grasping something fully", "un", "S", 83, "Root د ر ك (\"to reach, grasp\"), as in 6:103; sounds like Edraak, an Arabic e-learning site"], ["Qatra", "A drop: \"drop by drop, a river forms\"", "hb", "S", 80, "A drop: \"qatra qatra darya banta hai\"; one small reminders app uses it"], ["Qalam", "The pen: \"He taught by the pen\" (96:4)", "ys", "G", 80, "Too crowded: 5 Islamic apps with this name on Play"], ["Ajab", "Wondrous: \"a wondrous Quran\" (72:1)", "qw", "R", 78, "\"A wondrous Quran\" (72:1); Urdu ajab or ajeeb can also mean strange"], ["Mufassal", "Explained in detail (6:114)", "qw", "R", 78, "\"Set out in detail\" (6:114); every child knows Iman-e-Mufassal; free in both stores"], ["Mubin", "Clear: \"a clear Book\" (12:1)", "qw", "G", 77, "Too crowded: Already used by Mubin – Learn Quranic Arabic; Qur'an Mubin (500K+)"], ["Samajh", "Understanding (Urdu and Hindi)", "nw", "O", 85, "Clean in both stores, but too Urdu-heavy for Central and Southeast Asia"], ["Idrak", "Comprehension", "un", "C", 80, "Same word as Idraak with more name clashes, including a small Quran explorer app"], ["Basira", "Insight, inner sight (12:108)", "ys", "C", 77, "Insight (12:108); several small Islamic apps"], ["Baab", "Door or gate; also a chapter", "ys", "C", 76, "Door or chapter; easy to say, low emotion"], ["Usul", "Roots, principles", "ro", "C", 76, "Roots; Urdu usool reads as rules or principles"], ["Kataba", "\"He wrote\": the root of kitab and maktab", "ro", "C", 76, "\"He wrote\": a textbook root, low emotion"], ["Shajra", "Tree; a family tree", "ro", "C", 75, "Word-family tree image; Sufi lineage apps use the word"], ["Qareeb", "Near: \"I am near\" (2:186)", "en", "C", 75, "\"I am near\" (2:186); closeness, not understanding"], ["Mashq", "Practice", "hb", "C", 74, "Practice; feels like effort"], ["Yusr", "Ease: \"with hardship comes ease\" (94:6)", "am", "C", 74, "Ease (54:17); opaque; Yusr Quran apps exist"], ["Manzil", "Destination; one of the Quran's seven portions", "pa", "G", 74, "Too crowded: 20 Islamic apps with this name on Play"], ["Mahfooz", "Preserved, kept safe (85:22)", "qw", "C", 74, "Preserved; Urdu mahfooz means safe, so it reads as a security app"], ["Hikmah", "Wisdom", "qw", "C", 73, "Wisdom; hikmat also means herbal medicine in Urdu"], ["Noor", "Light", "lw", "G", 72, "Too crowded: 23 Islamic apps with this name on Play"], ["Iqtarib", "\"Draw near\" (96:19)", "en", "C", 72, "Last word of Surah Al-Alaq; clean but opaque"], ["Rahma", "Mercy", "lw", "C", 72, "Mercy; warm but off-mission"], ["Burhan", "Clear proof (4:174)", "qw", "C", 72, "Proof; Burhan Wani association in Pakistan and India"], ["Haqq", "Truth", "qw", "C", 72, "Truth; HAQQ crypto wallet"], ["Bushra", "Glad tidings", "ys", "C", 72, "Glad tidings; reads as a woman's name"], ["Rooh", "Spirit, soul", "qw", "C", 71, "Spirit; Tafseer Ruh-ul-Quran app (10K+)"], ["Hakeem", "Wise", "al", "C", 70, "Wise; in Urdu a hakeem is a herbal healer"], ["Naba", "The news: \"the great news\" (78:2)", "qw", "G", 69, "Too crowded: 10 Islamic apps with this name on Play"], ["Tibyan", "A clarification of all things (16:89)", "am", "C", 69, "Clarification (16:89): the exact promise, but opaque"], ["La Rayb", "\"No doubt in it\" (2:2)", "qw", "C", 69, "\"No doubt\" (2:2); promises certainty, not understanding"], ["Waseela", "A means, a way to reach something", "ys", "C", 69, "Everyday Urdu for \"means\"; BISP and Waseela microfinance associations"], ["Hudhud", "The hoopoe bird that brought news to Prophet Sulaiman (27:20)", "ys", "C", 69, "Sulaiman's hoopoe; in a circle test nobody knew the story"], ["Ababeel", "The flocks of birds in Surah Al-Fil", "ys", "C", 68, "Birds of Surah Fil; off-mission; also a Pakistani missile"], ["Kitab", "Book", "qw", "C", 68, "The Book; generic; Al-Kitab is the Bible in Indonesian"], ["Basair", "Insights, eye-openers (45:20)", "qw", "C", 68, "Insights (45:20); little recognition"], ["Basheer", "Bringer of glad tidings", "qw", "C", 68, "Bringer of glad tidings; common male name"], ["Tafseel", "Detailed explanation", "qw", "C", 67, "Urdu for \"details\"; heard as tafseer"], ["Furqan", "The Criterion between right and wrong (25:1)", "am", "G", 66, "Too crowded: 5 Islamic apps with this name on Play"], ["Majeed", "Glorious (50:1)", "qw", "G", 66, "Too crowded: 28 Islamic apps with this name on Play"], ["Azeem", "Great, magnificent", "qw", "C", 66, "Great; off-mission"], ["Muhkam", "Precise, firmly made", "qw", "C", 66, "Precise; Urdu muhkam means firm; cold"], ["Yaqeen", "Certainty", "ys", "G", 66, "Too crowded: 7 Islamic apps with this name on Play"], ["Wasi (for \"Al Waalsy\")", "Vast, all-encompassing", "en", "C", 66, "Vast; \"Al Waalsy\" is not a word as spelled"], ["Dawam", "Constancy, continuing", "hb", "C", 66, "Constancy; a Quran-reader app uses it"], ["Fateha", "The Opening: the first surah", "ys", "G", 65, "Too crowded: Already used by Learn Al-Fateha (10K+)"], ["Muyassar", "Made easy", "en", "G", 65, "Too crowded: Already used by Tafsiri Muyassar (50K+)"], ["Aneeb", "One who turns back to God", "en", "C", 65, "Turning in repentance; off-mission"], ["Ahsan", "The best: \"the best of speech\" (39:23)", "qw", "G", 65, "Too crowded: 7 Islamic apps with this name on Play"], ["Dhikr / Zikr", "Remembrance; the Reminder", "qw", "G", 64, "Too crowded: 24 Islamic apps with this name on Play"], ["Tazkirah", "A reminder", "qw", "C", 64, "Reminder; small reminder apps"], ["Kareem", "Noble, generous: \"a noble Quran\" (56:77)", "al", "G", 64, "Too crowded: 20 Islamic apps with this name on Play"], ["Nazeer", "A warner", "qw", "C", 64, "Warner; warning tone"], ["Muyasir", "One who makes things easy", "en", "C", 64, "Romanised, it looks like maysir (gambling)"], ["Aziz", "Mighty; dear", "qw", "C", 63, "Mighty; off-mission"], ["Munib", "One who turns to God", "en", "C", 62, "Turning back to God; off-mission"], ["Hukm", "Judgment, wisdom", "qw", "C", 62, "Judgment; Urdu hukm means order"], ["Mubarak", "Blessed", "qw", "G", 62, "Too crowded: 11 Islamic apps with this name on Play"], ["Musaddiq", "Confirming", "qw", "C", 62, "Confirming; Urdu musaddiqa means attested copy"], ["Shifa", "Healing", "qw", "G", 61, "Too crowded: 5 Islamic apps with this name on Play"], ["Qawl", "Word, speech", "qw", "C", 61, "The Word; a Quran-Qawl app exists"], ["Wahy", "Revelation", "qw", "C", 61, "Revelation; Wahy: Holy Quran is a large app"], ["Fussilat", "Explained in detail; the name of surah 41", "qw", "G", 61, "Too crowded: 5 Islamic apps with this name on Play"], ["Tanzeel", "Revelation sent down", "qw", "C", 60, "Revelation; Tanzil Quran app (100K+)"], ["Mukarrama", "Honoured", "qw", "C", 60, "Honoured; reads as Makkah al-Mukarramah"], ["Qarb", "Nearness", "en", "C", 60, "Heard as \"carb\" or karb (anguish)"], ["Qurb", "Closeness to God", "en", "G", 60, "Too crowded: 12 Islamic apps with this name on Play"], ["Islah", "Reform, improvement", "ys", "C", 59, "Reform, not understanding; an Ahmadiyya \"Islah App\" is the first store hit"], ["Balagh", "The message, and delivering it", "qw", "C", 58, "The Message; close to Urdu baligh (adult)"], ["Habl", "Rope: \"hold fast to the rope of Allah\" (3:103)", "qw", "C", 57, "The Rope; hard final consonants"], ["Wird", "A daily recitation portion", "hb", "C", 56, "Daily portion; English speakers hear \"weird\""], ["Qayyim", "Upright, straight", "qw", "C", 56, "Upright; read as Ibn al-Qayyim"], ["Haqqul Yaqeen", "Certain truth", "qw", "C", 56, "Certain truth; also a Shia book title"], ["Minhaj", "Method, way", "pa", "G", 55, "Too crowded: 9 Islamic apps with this name on Play"], ["Mutahhara", "Purified", "qw", "C", 54, "Purified; off-mission"], ["Muhaymin", "Guardian, watcher over", "qw", "C", 53, "Guardian; known mainly as a Name of Allah"], ["Maknoon", "Well-guarded, hidden", "qw", "C", 53, "Means hidden: the opposite promise"], ["Fasl", "Decisive: the word that settles (86:13)", "qw", "C", 52, "Decisive; Urdu fasal means crop"], ["Marfua", "Exalted, raised high", "qw", "C", 49, "Exalted; a hadith-grading term"], ["Mawiza", "Good counsel, admonition", "qw", "C", 47, "Admonition; preachy and opaque"], ["Munasiq", "Coordinator; one who arranges in order", "en", "C", 44, "Coordinator; sounds like manasik (Hajj rites)"], ["Aliyy", "Exalted, high", "qw", "C", 44, "Exalted; read as the name Ali"], ["Thaqil", "Weighty", "qw", "C", 43, "Means heavy"], ["Mutashabih", "Alike, consistent in itself", "qw", "G", 36, "Too crowded: 5 Islamic apps with this name on Play"], ["Iqra", "\"Read!\": the first revealed word (96:1)", "lw", "G", null, "Too crowded: Already used by Iqra – Quran Tutor (100K+); 17 Islamic apps with this name on Play"], ["Kalaam / Kalam", "Speech; the Word", "lw", "G", null, "Too crowded: Already used by Kalaam – Learn Quranic Arabic (100K+)"], ["Maani", "Meanings", "un", "G", null, "Too crowded: Already used by Maani: Ask the Quran (1K+); Aasaan Maani Quran (10K+)"], ["Siraat", "Path: \"the straight path\" (1:6)", "pa", "G", null, "Too crowded: Already used by Al Siraat: Learn Quran & Qaida (5M+)"], ["Sabeel", "Way, path", "pa", "G", null, "Too crowded: 5 Islamic apps with this name on Play"], ["Mafhoom", "Meaning; what is understood", "un", "G", null, "Too crowded: Already used by Tafseer Mafhoom-al-Quran (10K+)"], ["Tafheem", "Helping someone understand", "un", "G", null, "Too crowded: Already used by Tafheem-ul-Quran (500K+); 20 Islamic apps with this name on Play"], ["Yassarna", "\"We have made it easy\" (54:17)", "en", "G", null, "Too crowded: Already used by Yassarnal Quran primer (100K+); 5 Islamic apps with this name on Play"], ["Mathani", "Oft-repeated (15:87)", "en", "G", null, "Too crowded: Already used by Mathani – Memorize Quran (500K+)"], ["Huda / Hidaya", "Guidance", "lw", "G", null, "Too crowded: 12 Islamic apps with this name on Play"], ["Bayan", "Clear explanation", "qw", "G", null, "Too crowded: Already used by Bayan – Arabic Tutor; Bayan-ul-Quran (100K+); 14 Islamic apps with this name on Play"], ["Arabi", "Arabic", "qw", "G", null, "Too crowded: Already used by 25 Arabic-learning apps; 29 Islamic apps with this name on Play"], ["Fahm / Faham", "Understanding", "un", "G", null, "Too crowded: Already used by Learn Arabic – Fahm; Fahm: Understand Your Salah; 12 Islamic apps with this name on Play"], ["Musahil", "One who makes easy", "en", "G", null, "Musahhil means laxative in Arabic and Unani medicine"], ["Islah-e-Quran", "Islah (reform, improvement) with the Quran", "ys", "G", null, "In Urdu it reads as \"correction of the Quran\""], ["Kalamullah", "The Word of Allah", "qw", "G", null, "Names the app \"the Speech of Allah\""], ["Al-Kitab", "The Book", "qw", "G", null, "Alkitab is the Bible in Indonesian and Malay"], ["Dualingo", "Dua (prayer) + lingo (language)", "co", "G", null, "Near-identical to Duolingo, in the same category"], ["Tadabbur", "Deep reflection on the Quran (47:24)", "am", "G", null, "Too crowded: Already used by Tadabbur: Learn Quranic Arabic; Quran Tadabbur (500K+); 14 Islamic apps with this name on Play"], ["Sahl", "Easy", "am", "X", null, "Easy; opaque, and the -hl ending is hard"], ["Sahlah", "Easy (softer form)", "am", "X", null, "Softer form of Sahl; same problem"], ["Bayyin", "Make clear", "am", "G", null, "Too crowded: Already used by Bayyinah Arabic (Bayyinah Institute); 7 Islamic apps with this name on Play"], ["Wasl", "Connection", "am", "X", null, "Connection; opaque"], ["Sila", "Bond, connection", "am", "X", null, "Connection; opaque"], ["Lugha", "Language", "am", "X", null, "Language; opaque"], ["Fattah", "The Opener (a name of Allah)", "al", "X", null, "The Opener; clearly a divine Name, adab risk"], ["Alim", "Knowing; a scholar", "al", "G", null, "Too crowded: Already used by Alim Quran and Hadith Platform (50K+); 10 Islamic apps with this name on Play"], ["Hadi", "Guide", "al", "X", null, "The Guide; a common personal name"], ["Latif", "Gentle, subtle", "al", "X", null, "Subtle; off-mission"], ["Rauf", "Kind, compassionate", "al", "X", null, "Kind; off-mission"], ["Ayah", "A verse; a sign", "lw", "G", null, "Too crowded: Already used by Ayah: Learn Quran Word by Word; 14 Islamic apps with this name on Play"], ["Kalima", "Word", "lw", "G", null, "Too crowded: Already used by Kalima: Fusha Arabic AI Tutor; 9 Islamic apps with this name on Play"], ["Harf", "Letter", "lw", "G", null, "Too crowded: Already used by Harf Path: Learn Quran Arabic"], ["Iman", "Faith", "lw", "G", null, "Too crowded: 11 Islamic apps with this name on Play"], ["Dua", "Supplication, prayer", "lw", "G", null, "Too crowded: 30 Islamic apps with this name on Play"], ["Munir", "Radiant, giving light", "lw", "X", null, "Giving light; common name"], ["Asaan", "Easy (Urdu)", "nw", "X", null, "Easy; saturated (Asaan Mobile Account and others)"], ["Roshni", "Light (Urdu)", "nw", "X", null, "Light; South Asia only"], ["Samjho", "\"Understand!\" (Urdu)", "nw", "X", null, "Imperative of Samajh; same reach problem"], ["Rishta", "Bond, relationship (Urdu)", "nw", "X", null, "Bond; reads as marriage"], ["Kholo", "\"Open!\" (Urdu)", "nw", "X", null, "\"Open!\"; Urdu only"], ["Noori", "Full of light", "co", "X", null, "Coined from Noor, which is saturated"], ["Iqraly", "Iqra (\"read!\") made into a brand", "co", "G", null, "Too crowded: Already used by IQRALY: Learn Quran with AI (1K+)"], ["Quranly", "Quran made into a brand", "co", "X", null, "Joins the \"Quran + X\" crowd"], ["Ayati", "My verses", "co", "G", null, "Too crowded: 5 Islamic apps with this name on Play"], ["Fahmi", "My understanding", "co", "X", null, "Fahm is taken"], ["Lumin", "From lumen: light", "co", "X", null, "English; generic"], ["Rooted", "Firmly rooted (English)", "co", "X", null, "English; generic"], ["Root", "Root (English)", "co", "X", null, "English; generic"], ["Salah", "Prayer", "ys", "G", null, "Too crowded: 27 Islamic apps with this name on Play"], ["Khair", "Goodness", "ys", "G", null, "Too crowded: 6 Islamic apps with this name on Play"], ["Hayya alas Salah", "\"Come to prayer\", from the call to prayer", "ys", "X", null, "Call-to-prayer phrase; far too long"], ["Hasan", "Beautiful, good", "ys", "X", null, "The most common male name; impossible to own"], ["Tarseel", "Sending, transmission (Urdu)", "ys", "X", null, "One letter from Tarteel, a major competitor"], ["Warq", "Leaf, page", "ys", "X", null, "Urdu warq means silver foil on sweets"], ["Burq", "Lightning", "ys", "X", null, "Spelling unclear (Barq, Buraq)"], ["Rashada", "Right guidance", "ys", "X", null, "Right guidance; opaque verb form"], ["Mustaqeem", "Straight", "ys", "X", null, "\"Straight\" on its own; a common name"], ["Bashar", "Human being", "ys", "X", null, "Means human, not glad tidings; Assad association"], ["Misbah", "Lamp (24:35)", "ys", "G", null, "Too crowded: 18 Islamic apps with this name on Play"], ["Siraj", "Lamp, bright light (25:61)", "ys", "G", null, "Too crowded: 10 Islamic apps with this name on Play"], ["Sabaq", "Lesson (the madrasa word)", "ys", "G", null, "Too crowded: Already used by AL Sabaq – Learn to read Quran"], ["Miftah", "Key", "ro", "X", null, "Key; partial recognition"], ["Fath", "Opening; victory", "ro", "G", null, "Too crowded: 7 Islamic apps with this name on Play"], ["Iftah", "\"Open!\"", "ro", "X", null, "\"Open!\"; folded into Fataha"], ["Thulathi", "Three-letter, as in an Arabic root", "ro", "X", null, "Three-letter (root); opaque"], ["Asl", "Root, origin", "ro", "X", null, "Root; reads as \"genuine product\""], ["Manba", "Source, spring", "ro", "X", null, "Source; low energy"], ["Bunyad", "Foundation", "ro", "X", null, "Bunyad Foundation literacy NGO"], ["Jazr", "Root", "ro", "X", null, "Urdu jazr means square root"], ["Qara'a", "\"He read\": the root of Quran", "ro", "X", null, "The Quran's own root; glottal ending hard to say"], ["Nawara", "\"It shone\": the root of Noor", "ro", "X", null, "Root of light; reads as a personal name"], ["Darasa", "\"He studied\": the root of dars and madrasa", "ro", "X", null, "Study; echoes \"madrasa\""], ["Alima", "\"He knew\": the root of ilm and alim", "ro", "X", null, "Knowledge; reads as a woman's name"], ["Jama'a", "\"He gathered\"", "ro", "X", null, "Read as Jamaat-e-Islami"], ["Rahama", "\"He had mercy\"", "ro", "X", null, "Ar-Rahman is an exclusive divine Name"], ["Istiqamah", "Steadfastness", "hb", "X", null, "An app named Istiqama exists; long"], ["Sabr", "Patience", "hb", "G", null, "Too crowded: 8 Islamic apps with this name on Play"], ["Riyaz", "Practice, discipline", "hb", "X", null, "Music-practice association"], ["Dars", "Lesson", "hb", "X", null, "Lesson; generic and overused"], ["Takrar", "Repetition", "hb", "X", null, "Urdu takrar means quarrel"], ["Wazifa", "A daily recitation practice", "hb", "G", null, "Too crowded: 8 Islamic apps with this name on Play"], ["Aadat", "Habit", "hb", "X", null, "Urdu default is \"bad habit\""], ["Hifz", "Memorisation", "hb", "G", null, "Too crowded: 25 Islamic apps with this name on Play"], ["Tasbih", "Glorification; prayer beads", "hb", "G", null, "Too crowded: 19 Islamic apps with this name on Play"], ["Manara", "Lighthouse, minaret", "pa", "X", null, "Lighthouse; Manara edtech brand"], ["Raahi", "Traveller (Urdu)", "pa", "X", null, "Traveller; South Asia only; good as a learner rank"], ["Raah", "Path (Urdu and Persian)", "pa", "X", null, "Path; Urdu and Persian only"], ["Raasta", "Road, way (Urdu)", "pa", "X", null, "A literal road"], ["Musafir", "Traveller", "pa", "X", null, "Musafir.com travel brand"], ["Safar", "Journey", "pa", "X", null, "Travel apps; month superstition"], ["Rahbar", "Guide (Persian and Urdu)", "pa", "X", null, "Title of Iran's Supreme Leader"], ["Rahnuma", "Guide (Urdu)", "pa", "X", null, "Pakistan's family-planning NGO"], ["Tariqa", "Way, method", "pa", "X", null, "A Sufi order"], ["Sharia / Najd", "Sharia: a path to water; Najd: highland", "pa", "X", null, "Legal and political associations"], ["Qibla", "The direction of prayer", "pa", "G", null, "Too crowded: 29 Islamic apps with this name on Play"], ["Aql", "Reason, intellect", "un", "X", null, "Intellect; hard to say in English"], ["Fikr", "Thought", "un", "X", null, "Urdu fikr means worry"], ["Ilm", "Knowledge", "un", "G", null, "Too crowded: Already used by Quran Ilm: Learn Quran Words; 7 Islamic apps with this name on Play"], ["Ghaur", "Deep reflection (Urdu)", "de", "X", null, "Deep reflection; Urdu-heavy; good for a deep-dive mode"], ["Marjan", "Coral (55:22)", "de", "X", null, "Coral (55:22); depth only with a story"], ["Rasikh", "Firmly rooted in knowledge (3:7)", "de", "X", null, "Firmly rooted (3:7); better as the top learner rank"], ["Bahr", "Sea, ocean", "de", "X", null, "Sea; Bahria association"], ["Itqan", "Mastery, perfection", "de", "G", null, "Too crowded: Already used by Itqan: Learn Tajweed & Quran; 5 Islamic apps with this name on Play"], ["Ameeq", "Deep", "de", "X", null, "Deep; literary, hard to say"], ["Tahqiq", "Research, investigation", "de", "X", null, "Research; academic, cold"], ["Lu'lu", "Pearl (55:22)", "de", "X", null, "Pearl; Lulu Hypermarket"], ["Gehrai", "Depth (Urdu)", "de", "X", null, "Depth; Urdu only"], ["Ghawwas", "Diver", "de", "X", null, "Diver; in the Quran the divers are jinn"], ["Tilawat", "Recitation of the Quran: the Urdu word every reader uses", "ys", "C", 65, "Everyone in the audience knows it, but it promises recitation, which they can already do, not understanding; many Tilawat/Tilawah Quran apps"], ["Yaqrau", "\"He is reading\"", "ys", "C", 55, "Free in both stores, but the hamza makes it hard to say and spell (Yaqrau, Yaqra, Yaqraoo), and \"he reads\" points at someone else"], ["Li-Naqra", "\"So that we may read\"", "ys", "C", 64, "Inclusive \"let us read\" feel and free in both stores; reading is not understanding, and the hyphen and hamza make it hard to spell (Linaqra, Li Naqra)"], ["Tadaruj", "Progression: moving up step by step", "ys", "C", 71, "Names the step-by-step path the app is built on; free in both stores. Few in the audience know the word, and the doubled r splits the spelling (Tadaruj, Tadarruj)"], ["Tadreej", "Gradual: the Urdu word in \"ba-tadreej\" (step by step)", "ys", "C", 78, "Everyday Urdu (\"ba-tadreej\") for gradual progress, and free in both stores; sounds close to Tadreeb, a common name for training apps"], ["Daraja", "Level, grade: the Urdu \"darja\" (class) everyone knows", "ys", "C", 79, "Instantly familiar from Urdu \"darja\" (school grade) and fits levels in a learning app; but a \"Daraja: Learn Islam & Quran\" app exists, plus Daraja jobs and Tanzania brands"], ["Darajat", "Ranks, levels", "ys", "C", 75, "The best Quranic hook of the group (58:11 ties knowledge to rising in rank); but \"Darajat: Fun Islamic Learning\" already uses the name"], ["Madarij", "Ascending steps, stages", "ys", "C", 60, "Steps of ascent, a good fit; but it reads as a classic book title (Madarij-un-Nabuwwat, a seerah widely read in Urdu)"]];
-const LANES={am:'Arabic meaning',lw:'Islamic loanwords',nw:'Native words',al:'Names of Allah',co:'Coined',ys:'Your suggestions',hb:'Habit',pa:'Path',un:'Understanding',de:'Depth',ro:'Roots',en:'Ease and nearness',qw:"Quran's own words"};
-const STS={S:'Finalist',R:'Reserve',O:'Set aside',C:'Scored',G:'Failed a check',X:'Rejected early'};
-const W=[['Mission fit',20],['Comprehension',15],['Speak and spell',15],['Memorable',15],['Store saturation',15],['Emotional pull',10],['Association risk',10]];
-const OPT={lang:['Urdu','Hindi','Bengali','Uzbek','Tajik','Malay or Indonesian','Turkish','Arabic','English','Other'],region:['Pakistan','India','Bangladesh','Central Asia','Southeast Asia','Gulf','UK or Europe','North America','Other'],script:['I recite but don\'t understand','I understand a little','I understand most','I can\'t read it']};
-const AR={"Rehal": "رَحْل", "Fataha": "فَتَحَ", "Idraak": "إِدْرَاك", "Qatra": "قَطْرَة", "Qalam": "قَلَم", "Ajab": "عَجَب", "Mufassal": "مُفَصَّل", "Mubin": "مُبِين", "Samajh": "سمجھ", "Basira": "بَصِيرَة", "Baab": "بَاب", "Usul": "أُصُول", "Kataba": "كَتَبَ", "Shajra": "شَجَرَة", "Qareeb": "قَرِيب", "Mashq": "مَشْق", "Yusr": "يُسْر", "Manzil": "مَنْزِل", "Mahfooz": "مَحْفُوظ", "Hikmah": "حِكْمَة", "Noor": "نُور", "Iqtarib": "اِقْتَرِبْ", "Rahma": "رَحْمَة", "Burhan": "بُرْهَان", "Haqq": "حَقّ", "Bushra": "بُشْرَىٰ", "Rooh": "رُوح", "Hakeem": "حَكِيم", "Naba": "نَبَأ", "Tibyan": "تِبْيَان", "La Rayb": "لَا رَيْبَ", "Waseela": "وَسِيلَة", "Hudhud": "هُدْهُد", "Ababeel": "أَبَابِيل", "Kitab": "كِتَاب", "Basair": "بَصَائِر", "Basheer": "بَشِير", "Tafseel": "تَفْصِيل", "Furqan": "فُرْقَان", "Majeed": "مَجِيد", "Azeem": "عَظِيم", "Muhkam": "مُحْكَم", "Yaqeen": "يَقِين", "Wasi": "وَاسِع", "Dawam": "دَوَام", "Fateha": "فَاتِحَة", "Muyassar": "مُيَسَّر", "Aneeb": "أُنِيب", "Ahsan": "أَحْسَن", "Dhikr": "ذِكْر", "Tazkirah": "تَذْكِرَة", "Kareem": "كَرِيم", "Nazeer": "نَذِير", "Muyasir": "مُيَسِّر", "Aziz": "عَزِيز", "Munib": "مُنِيب", "Hukm": "حُكْم", "Mubarak": "مُبَارَك", "Musaddiq": "مُصَدِّق", "Shifa": "شِفَاء", "Qawl": "قَوْل", "Wahy": "وَحْي", "Fussilat": "فُصِّلَتْ", "Tanzeel": "تَنْزِيل", "Mukarrama": "مُكَرَّمَة", "Qarb": "قَرْب", "Qurb": "قُرْب", "Islah": "إِصْلَاح", "Balagh": "بَلَاغ", "Habl": "حَبْل", "Wird": "وِرْد", "Qayyim": "قَيِّم", "Haqqul Yaqeen": "حَقُّ الْيَقِين", "Minhaj": "مِنْهَاج", "Mutahhara": "مُطَهَّرَة", "Muhaymin": "مُهَيْمِن", "Maknoon": "مَكْنُون", "Fasl": "فَصْل", "Marfua": "مَرْفُوعَة", "Mawiza": "مَوْعِظَة", "Munasiq": "مُنَسِّق", "Aliyy": "عَلِيّ", "Thaqil": "ثَقِيل", "Mutashabih": "مُتَشَابِه", "Iqra": "اِقْرَأْ", "Kalaam": "كَلَام", "Maani": "مَعَانِي", "Siraat": "صِرَاط", "Sabeel": "سَبِيل", "Mafhoom": "مَفْهُوم", "Tafheem": "تَفْهِيم", "Yassarna": "يَسَّرْنَا", "Mathani": "مَثَانِي", "Huda": "هُدًى", "Hidaya": "هِدَايَة", "Bayan": "بَيَان", "Arabi": "عَرَبِيّ", "Fahm": "فَهْم", "Musahil": "مُسَهِّل", "Islah-e-Quran": "اصلاحِ قرآن", "Kalamullah": "كَلَامُ اللّٰه", "Al-Kitab": "الْكِتَاب", "Tadabbur": "تَدَبُّر", "Sahl": "سَهْل", "Sahlah": "سَهْلَة", "Bayyin": "بَيِّن", "Wasl": "وَصْل", "Sila": "صِلَة", "Lugha": "لُغَة", "Fattah": "فَتَّاح", "Alim": "عَالِم", "Hadi": "هَادِي", "Latif": "لَطِيف", "Rauf": "رَؤُوف", "Ayah": "آيَة", "Kalima": "كَلِمَة", "Harf": "حَرْف", "Iman": "إِيمَان", "Dua": "دُعَاء", "Munir": "مُنِير", "Asaan": "آسان", "Roshni": "روشنی", "Samjho": "سمجھو", "Rishta": "رشتہ", "Kholo": "کھولو", "Noori": "نوری", "Ayati": "آيَاتِي", "Fahmi": "فَهْمِي", "Salah": "صَلَاة", "Khair": "خَيْر", "Hayya alas Salah": "حَيَّ عَلَى الصَّلَاة", "Hasan": "حَسَن", "Tarseel": "ترسیل", "Warq": "وَرَق", "Burq": "بَرْق", "Rashada": "رَشَدَ", "Mustaqeem": "مُسْتَقِيم", "Bashar": "بَشَر", "Misbah": "مِصْبَاح", "Siraj": "سِرَاج", "Sabaq": "سبق", "Miftah": "مِفْتَاح", "Fath": "فَتْح", "Iftah": "اِفْتَحْ", "Thulathi": "ثُلَاثِيّ", "Asl": "أَصْل", "Manba": "مَنْبَع", "Bunyad": "بنیاد", "Jazr": "جَذْر", "Qara'a": "قَرَأَ", "Nawara": "نَوَرَ", "Darasa": "دَرَسَ", "Alima": "عَلِمَ", "Jama'a": "جَمَعَ", "Rahama": "رَحِمَ", "Istiqamah": "اِسْتِقَامَة", "Sabr": "صَبْر", "Riyaz": "ریاض", "Dars": "دَرْس", "Takrar": "تکرار", "Wazifa": "وظیفہ", "Aadat": "عادت", "Hifz": "حِفْظ", "Tasbih": "تَسْبِيح", "Manara": "مَنَارَة", "Raahi": "راہی", "Raah": "راہ", "Raasta": "راستہ", "Musafir": "مُسَافِر", "Safar": "سَفَر", "Rahbar": "رہبر", "Rahnuma": "رہنما", "Tariqa": "طَرِيقَة", "Sharia": "شَرِيعَة", "Najd": "نَجْد", "Qibla": "قِبْلَة", "Aql": "عَقْل", "Fikr": "فکر", "Ilm": "عِلْم", "Ghaur": "غور", "Marjan": "مَرْجَان", "Rasikh": "رَاسِخ", "Bahr": "بَحْر", "Itqan": "إِتْقَان", "Ameeq": "عَمِيق", "Tahqiq": "تَحْقِيق", "Lu'lu": "لُؤْلُؤ", "Gehrai": "گہرائی", "Ghawwas": "غَوَّاص", "Tilawat": "تلاوت", "Yaqrau": "يقرأ", "Li-Naqra": "لِنَقْرَأ", "Tadaruj": "تدرّج", "Tadreej": "تدریج", "Daraja": "درجة", "Darajat": "درجات", "Madarij": "مدارج"};
-const RF={"Rehal": "Quran 12:70 · a saddlebag", "Fataha": "Quran 48:1", "Idraak": "Root د ر ك · Quran 6:103", "Qatra": "Arabic and Urdu word; not in the Quran", "Ajab": "Quran 72:1", "Mufassal": "Quran 6:114", "Samajh": "Urdu and Hindi word", "Basira": "Quran 12:108", "Baab": "Quran 12:67", "Usul": "Quran 14:24 · plural of asl", "Kataba": "Quran 2:183", "Shajra": "Quran 14:24", "Qareeb": "Quran 2:186", "Mashq": "Urdu and Persian word", "Yusr": "Quran 94:6", "Mahfooz": "Quran 85:22", "Hikmah": "Quran 2:269", "Iqtarib": "Quran 96:19", "Rahma": "Quran 17:82", "Burhan": "Quran 4:174", "Haqq": "Quran 17:105", "Bushra": "Quran 16:89", "Rooh": "Quran 42:52", "Hakeem": "Quran 36:2", "Tibyan": "Quran 16:89", "La Rayb": "Quran 2:2", "Waseela": "Quran 5:35", "Hudhud": "Quran 27:20", "Ababeel": "Quran 105:3", "Kitab": "Quran 2:2", "Basair": "Quran 45:20", "Basheer": "Quran 41:4", "Tafseel": "Quran 12:111", "Azeem": "Quran 15:87", "Muhkam": "Quran 11:1", "Wasi": "Quran 2:115", "Dawam": "Quran 70:23", "Aneeb": "Quran 11:88", "Tazkirah": "Quran 20:3", "Nazeer": "Quran 41:4", "Muyasir": "Root ي س ر · Quran 54:17", "Aziz": "Quran 41:41", "Munib": "Quran 50:33", "Hukm": "Quran 13:37", "Musaddiq": "Quran 2:97", "Qawl": "Quran 28:51", "Wahy": "Quran 21:45", "Tanzeel": "Quran 26:192", "Mukarrama": "Quran 80:13", "Qarb": "Root ق ر ب · Quran 96:19", "Islah": "Quran 11:88", "Balagh": "Quran 14:52", "Habl": "Quran 3:103", "Wird": "Quran 11:98 · \"daily portion\" is a later meaning", "Qayyim": "Quran 18:2", "Haqqul Yaqeen": "Quran 69:51", "Mutahhara": "Quran 80:14", "Muhaymin": "Quran 5:48", "Maknoon": "Quran 56:78", "Fasl": "Quran 86:13", "Marfua": "Quran 80:14", "Mawiza": "Quran 10:57", "Munasiq": "Arabic word; not in the Quran", "Aliyy": "Quran 43:4", "Thaqil": "Quran 73:5", "Musahil": "Arabic word; not in the Quran", "Islah-e-Quran": "Urdu phrase", "Kalamullah": "Quran 9:6", "Al-Kitab": "Quran 2:2", "Dualingo": "Coined name (dua + lingo)", "Sahl": "Arabic word; not in the Quran", "Sahlah": "Arabic word; not in the Quran", "Wasl": "Root و ص ل · Quran 13:21", "Sila": "Root و ص ل · Quran 13:21", "Lugha": "Arabic word; not in the Quran", "Fattah": "Quran 34:26", "Hadi": "Quran 25:31", "Latif": "Quran 6:103", "Rauf": "Quran 2:143", "Munir": "Quran 25:61", "Asaan": "Urdu and Persian word", "Roshni": "Urdu and Hindi word", "Samjho": "Urdu and Hindi word", "Rishta": "Urdu and Hindi word", "Kholo": "Urdu and Hindi word", "Noori": "Urdu adjective from noor", "Quranly": "Coined name", "Fahmi": "Root ف ه م · Quran 21:79", "Lumin": "English, coined from Latin lumen", "Rooted": "English word", "Root": "English word", "Hayya alas Salah": "From the call to prayer; not in the Quran", "Hasan": "Quran 3:37", "Tarseel": "Urdu word", "Warq": "Quran 7:22", "Burq": "Quran 2:19", "Rashada": "Quran 72:10", "Mustaqeem": "Quran 1:6", "Bashar": "Quran 17:93", "Miftah": "Root ف ت ح · Quran 6:59 · plural mafātiḥ", "Iftah": "Quran 7:89", "Thulathi": "Arabic grammar term; not in the Quran", "Asl": "Quran 14:24", "Manba": "Root ن ب ع · Quran 17:90", "Bunyad": "Urdu and Persian word", "Jazr": "Arabic word; not in the Quran", "Qara'a": "Quran 75:18", "Nawara": "Root ن و ر · Quran 24:35", "Darasa": "Quran 6:105", "Alima": "Quran 2:60", "Jama'a": "Quran 104:2", "Rahama": "Quran 11:43", "Istiqamah": "Root ق و م · Quran 41:30", "Riyaz": "Urdu word", "Dars": "Root د ر س · Quran 68:37", "Takrar": "Urdu word", "Aadat": "Urdu word", "Manara": "Arabic word; not in the Quran", "Raahi": "Urdu word", "Raah": "Urdu and Persian word", "Raasta": "Urdu word", "Musafir": "Root س ف ر · Quran 2:184", "Safar": "Quran 2:184", "Rahbar": "Urdu and Persian word", "Rahnuma": "Urdu and Persian word", "Tariqa": "Quran 20:104", "Sharia": "Quran 45:18", "Najd": "Quran 90:10", "Aql": "Root ع ق ل · Quran 2:44", "Fikr": "Root ف ك ر · Quran 3:191", "Ghaur": "Quran 67:30 · sinking deep; \"reflection\" is the Urdu sense", "Marjan": "Quran 55:22", "Rasikh": "Quran 3:7", "Bahr": "Quran 18:109", "Ameeq": "Quran 22:27", "Tahqiq": "Arabic and Urdu word; not in the Quran", "Lu'lu": "Quran 55:22", "Gehrai": "Urdu word", "Ghawwas": "Quran 38:37", "Tilawat": "Quran 2:121 · \"ḥaqqa tilāwatihi\": recite it as it should be recited", "Yaqrau": "Root ق ر أ · Quran 10:94, 17:71 have the plural yaqraʾūna; the singular is not in the Quran", "Li-Naqra": "Root ق ر أ · close to Quran 17:93 \"kitāban naqraʾuhu\" (a book we can read); the exact phrase is not in the Quran", "Tadaruj": "Root د ر ج · the word is not in the Quran; the root gives darajāt, \"ranks\" (58:11). Also spelled Tadarruj", "Tadreej": "Root د ر ج · Urdu and Persian form; not in the Quran", "Daraja": "Quran 2:228, 4:95 · root د ر ج", "Darajat": "Quran 58:11 · Allah raises in ranks (darajāt) those given knowledge; also 6:83 · root د ر ج", "Madarij": "Root د ر ج · not in the Quran; known from the books Madarij al-Salikin and Madarij-un-Nabuwwat"};
-const INFO={};
-const CARD={"Rehal": {"tr": "Rehal", "mean": "The wooden stand that holds the Quran while you recite", "root": "ر ح ل", "rootTr": "r-ḥ-l", "rootMean": "", "vref": "12:70", "vAr": "ٱلسِّقَايَةَ فِى رَحْلِ أَخِيهِ ثُمَّ", "vEn": "the drinking cup in the bag (of) his brother Then", "vk": "Q"}, "Fataha": {"tr": "Fataḥa", "say": "fa-ta-ha", "mean": "To open", "forms": "Fataḥa (opened) · Iftaḥ (open!) · Fatḥ (an opening)", "vref": "48:1", "vAr": "إِنَّا فَتَحْنَا لَكَ فَتْحًۭا مُّبِينًۭا", "vEn": "Indeed, We have opened for you a clear opening.", "vk": "Q", "root": "ف ت ح", "rootTr": "f-t-ḥ", "rootMean": "to open"}, "Idraak": {"tr": "Idrāk", "say": "id-raak", "mean": "Comprehension: grasping something fully", "vref": "6:103", "vAr": "لَّا تُدْرِكُهُ ٱلْأَبْصَـٰرُ وَهُوَ يُدْرِكُ ٱلْأَبْصَـٰرَ", "vEn": "No vision can grasp Him, but He grasps all vision.", "vk": "R", "root": "د ر ك", "rootTr": "d-r-k", "rootMean": "to reach, grasp"}, "Qatra": {"tr": "Qatra", "mean": "A drop: \"drop by drop, a river forms\"", "root": "ق ط ر", "rootTr": "q-ṭ-r", "rootMean": "", "orig": "Arabic and Urdu word; not in the Quran"}, "Ajab": {"tr": "Ajab", "mean": "Wondrous: \"a wondrous Quran\"", "root": "ع ج ب", "rootTr": "ʿ-j-b", "rootMean": "", "vref": "72:1", "vAr": "سَمِعْنَا قُرْءَانًا عَجَبًۭا", "vEn": "heard a Quran amazing", "vk": "Q"}, "Mufassal": {"tr": "Mufassal", "mean": "Explained in detail", "root": "ف ص ل", "rootTr": "f-ṣ-l", "rootMean": "to set out in detail", "vref": "6:114", "vAr": "إِلَيْكُمُ ٱلْكِتَـٰبَ مُفَصَّلًۭا ۚ وَٱلَّذِينَ ءَاتَيْنَـٰهُمُ", "vEn": "to you the Book explained in detail And those (to) whom We gave them", "vk": "Q"}, "Samajh": {"tr": "Samajh", "mean": "Understanding (Urdu and Hindi)", "orig": "Urdu and Hindi word"}, "Basira": {"tr": "Basira", "mean": "Insight, inner sight", "root": "ب ص ر", "rootTr": "b-ṣ-r", "rootMean": "to see", "vref": "12:108", "vAr": "ٱللَّهِ ۚ عَلَىٰ بَصِيرَةٍ أَنَا۠ وَمَنِ", "vEn": "Allah with insight I and whoever", "vk": "Q"}, "Baab": {"tr": "Baab", "mean": "Door or gate; also a chapter", "root": "ب و ب", "rootTr": "b-w-b", "rootMean": "", "vref": "12:67", "vAr": "وَٱدْخُلُوا۟ مِنْ أَبْوَٰبٍۢ مُّتَفَرِّقَةٍۢ ۖ وَمَآ", "vEn": "but enter from gates different And not", "vk": "Q"}, "Usul": {"tr": "Usul", "mean": "Roots, principles", "root": "ا ص ل", "rootTr": "ʾ-ṣ-l", "rootMean": "root, origin", "vref": "14:24", "vAr": "كَشَجَرَةٍۢ طَيِّبَةٍ أَصْلُهَا ثَابِتٌۭ وَفَرْعُهَا", "vEn": "(is) like a tree good its root (is) firm and its branches", "vk": "Q"}, "Kataba": {"tr": "Kataba", "mean": "\"He wrote\": the root of kitab and maktab", "root": "ك ت ب", "rootTr": "k-t-b", "rootMean": "to write", "vref": "2:183", "vAr": "ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ", "vEn": "who believe[d] Is prescribed for you [the] fasting", "vk": "Q"}, "Shajra": {"tr": "Shajra", "mean": "Tree; a family tree", "root": "ش ج ر", "rootTr": "sh-j-r", "rootMean": "", "vref": "14:24", "vAr": "كَلِمَةًۭ طَيِّبَةًۭ كَشَجَرَةٍۢ طَيِّبَةٍ أَصْلُهَا", "vEn": "a word good (is) like a tree good its root", "vk": "Q"}, "Qareeb": {"tr": "Qareeb", "mean": "Near: \"I am near\"", "root": "ق ر ب", "rootTr": "q-r-b", "rootMean": "to be near", "vref": "2:186", "vAr": "عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ", "vEn": "about Me then indeed I am near I respond (to the) invocation", "vk": "Q"}, "Mashq": {"tr": "Mashq", "say": "mashq", "mean": "Practice, drill: the Urdu word for practising writing", "orig": "Urdu and Persian word, from Arabic", "root": "م ش ق", "rootTr": "m-sh-q", "rootMean": "to practise writing"}, "Yusr": {"tr": "Yusr", "mean": "Ease: \"with hardship comes ease\"", "root": "ي س ر", "rootTr": "y-s-r", "rootMean": "to be easy", "vref": "94:6", "vAr": "مَعَ ٱلْعُسْرِ يُسْرًۭا", "vEn": "with the hardship (is) ease", "vk": "Q"}, "Mahfooz": {"tr": "Mahfooz", "mean": "Preserved, kept safe", "root": "ح ف ظ", "rootTr": "ḥ-f-ẓ", "rootMean": "", "vref": "85:22", "vAr": "فِى لَوْحٍۢ مَّحْفُوظٍۭ", "vEn": "In a Tablet Guarded", "vk": "Q"}, "Hikmah": {"tr": "Hikmah", "mean": "Wisdom", "root": "ح ك م", "rootTr": "ḥ-k-m", "rootMean": "wisdom, judgement", "vref": "2:269", "vAr": "يُؤْتِى ٱلْحِكْمَةَ مَن يَشَآءُ ۚ", "vEn": "He grants [the] wisdom (to) whom He wills", "vk": "Q"}, "Iqtarib": {"tr": "Iqtarib", "mean": "\"Draw near\"", "root": "ق ر ب", "rootTr": "q-r-b", "rootMean": "to be near", "vref": "96:19", "vAr": "تُطِعْهُ وَٱسْجُدْ وَٱقْتَرِب ۩", "vEn": "obey him But prostrate and draw near (to Allah)", "vk": "Q"}, "Rahma": {"tr": "Rahma", "mean": "Mercy", "root": "ر ح م", "rootTr": "r-ḥ-m", "rootMean": "mercy", "vref": "17:82", "vAr": "هُوَ شِفَآءٌۭ وَرَحْمَةٌۭ لِّلْمُؤْمِنِينَ ۙ وَلَا", "vEn": "it (is) a healing and a mercy for the believers but not", "vk": "Q"}, "Burhan": {"tr": "Burhan", "mean": "Clear proof", "root": "ب ر ه ن", "rootTr": "b-r-h-n", "rootMean": "", "vref": "4:174", "vAr": "قَدْ جَآءَكُم بُرْهَـٰنٌۭ مِّن رَّبِّكُمْ", "vEn": "Surely has come to you a convincing proof from your Lord", "vk": "Q"}, "Haqq": {"tr": "Haqq", "mean": "Truth", "root": "ح ق ق", "rootTr": "ḥ-q-q", "rootMean": "truth", "vref": "17:105", "vAr": "وَبِٱلْحَقِّ أَنزَلْنَـٰهُ وَبِٱلْحَقِّ", "vEn": "And with the truth We sent it down and with the truth", "vk": "Q"}, "Bushra": {"tr": "Bushra", "mean": "Glad tidings", "root": "ب ش ر", "rootTr": "b-sh-r", "rootMean": "good news", "vref": "16:89", "vAr": "وَهُدًۭى وَرَحْمَةًۭ وَبُشْرَىٰ لِلْمُسْلِمِينَ", "vEn": "and a guidance and mercy and glad tidings for the Muslims", "vk": "Q"}, "Rooh": {"tr": "Rooh", "mean": "Spirit, soul", "root": "ر و ح", "rootTr": "r-w-ḥ", "rootMean": "", "vref": "42:52", "vAr": "أَوْحَيْنَآ إِلَيْكَ رُوحًۭا مِّنْ أَمْرِنَا ۚ", "vEn": "We have revealed to you an inspiration by Our Command", "vk": "Q"}, "Hakeem": {"tr": "Hakeem", "mean": "Wise", "root": "ح ك م", "rootTr": "ḥ-k-m", "rootMean": "wisdom, judgement", "vref": "36:2", "vAr": "وَٱلْقُرْءَانِ ٱلْحَكِيمِ", "vEn": "By the Quran the Wise", "vk": "Q"}, "Tibyan": {"tr": "Tibyān", "say": "tib-yaan", "mean": "A clear explanation", "vref": "16:89", "vAr": "وَنَزَّلْنَا عَلَيْكَ ٱلْكِتَـٰبَ تِبْيَـٰنًۭا لِّكُلِّ شَىْءٍۢ", "vEn": "We sent down to you the Book as a clear explanation of all things.", "vk": "Q", "root": "ب ي ن", "rootTr": "b-y-n", "rootMean": "to be clear"}, "La Rayb": {"tr": "La Rayb", "mean": "\"No doubt in it\"", "root": "ر ي ب", "rootTr": "r-y-b", "rootMean": "", "vref": "2:2", "vAr": "ٱلْكِتَـٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًۭى", "vEn": "(is) the book no doubt in it a Guidance", "vk": "Q"}, "Waseela": {"tr": "Wasīla", "say": "wa-see-la", "mean": "A means, a way to reach something", "vref": "5:35", "vAr": "وَٱبْتَغُوٓا۟ إِلَيْهِ ٱلْوَسِيلَةَ", "vEn": "And seek the means of reaching Him.", "vk": "Q", "root": "و س ل", "rootTr": "w-s-l", "rootMean": "to seek a means"}, "Hudhud": {"tr": "Hudhud", "mean": "The hoopoe bird that brought news to Prophet Sulaiman", "root": "ه د ه د", "rootTr": "h-d-h-d", "rootMean": "", "vref": "27:20", "vAr": "لَآ أَرَى ٱلْهُدْهُدَ أَمْ كَانَ", "vEn": "not I see the hoopoe or is he", "vk": "Q"}, "Ababeel": {"tr": "Ababeel", "mean": "The flocks of birds in Surah Al-Fil", "root": "ا ب ل", "rootTr": "ʾ-b-l", "rootMean": "", "vref": "105:3", "vAr": "عَلَيْهِمْ طَيْرًا أَبَابِيلَ", "vEn": "against them birds (in) flocks", "vk": "Q"}, "Kitab": {"tr": "Kitab", "mean": "Book", "root": "ك ت ب", "rootTr": "k-t-b", "rootMean": "to write", "vref": "2:2", "vAr": "ذَٰلِكَ ٱلْكِتَـٰبُ لَا رَيْبَ ۛ", "vEn": "That (is) the book no doubt", "vk": "Q"}, "Basair": {"tr": "Baṣāʾir", "say": "ba-saa-ir", "mean": "Insights, things that open the eyes", "vref": "45:20", "vAr": "هَـٰذَا بَصَـٰٓئِرُ لِلنَّاسِ", "vEn": "This is insight for people.", "vk": "Q", "root": "ب ص ر", "rootTr": "b-ṣ-r", "rootMean": "to see"}, "Basheer": {"tr": "Bashīr", "say": "ba-sheer", "mean": "Bringer of good news", "vref": "41:4", "vAr": "بَشِيرًۭا وَنَذِيرًۭا", "vEn": "Bringing good news and a warning (said of the Quran).", "vk": "Q", "root": "ب ش ر", "rootTr": "b-sh-r", "rootMean": "good news"}, "Tafseel": {"tr": "Tafseel", "mean": "Detailed explanation", "root": "ف ص ل", "rootTr": "f-ṣ-l", "rootMean": "to set out in detail", "vref": "12:111", "vAr": "بَيْنَ يَدَيْهِ وَتَفْصِيلَ كُلِّ شَىْءٍۢ", "vEn": "(was) before it (was) before it and a detailed explanation (of) all things", "vk": "Q"}, "Azeem": {"tr": "Azeem", "mean": "Great, magnificent", "root": "ع ظ م", "rootTr": "ʿ-ẓ-m", "rootMean": "", "vref": "15:87", "vAr": "ٱلْمَثَانِى وَٱلْقُرْءَانَ ٱلْعَظِيمَ", "vEn": "the oft-repeated and the Quran Great", "vk": "Q"}, "Muhkam": {"tr": "Muhkam", "mean": "Precise, firmly made", "root": "ح ك م", "rootTr": "ḥ-k-m", "rootMean": "wisdom, judgement", "vref": "11:1", "vAr": "الٓر ۚ كِتَـٰبٌ أُحْكِمَتْ ءَايَـٰتُهُۥ ثُمَّ", "vEn": "Alif Lam Ra (This is) a Book are perfected its Verses moreover", "vk": "Q"}, "Wasi": {"tr": "Wasi", "mean": "Vast, all-encompassing", "root": "و س ع", "rootTr": "w-s-ʿ", "rootMean": "", "vref": "2:115", "vAr": "إِنَّ ٱللَّهَ وَٰسِعٌ عَلِيمٌۭ", "vEn": "Indeed Allah (is) All-Encompassing All-Knowing", "vk": "Q"}, "Dawam": {"tr": "Dawām", "say": "da-waam", "mean": "Constancy, keeping at it", "vref": "70:23", "vAr": "ٱلَّذِينَ هُمْ عَلَىٰ صَلَاتِهِمْ دَآئِمُونَ", "vEn": "Those who are constant in their prayer.", "vk": "R", "root": "د و م", "rootTr": "d-w-m", "rootMean": "to last"}, "Aneeb": {"tr": "Unīb", "say": "u-neeb", "mean": "I turn (back to God)", "forms": "Unību (I turn) · Munīb (one who turns) · Inābah (turning back)", "vref": "11:88", "vAr": "عَلَيْهِ تَوَكَّلْتُ وَإِلَيْهِ أُنِيبُ", "vEn": "In Him I trust, and to Him I turn.", "vk": "Q", "root": "ن و ب", "rootTr": "n-w-b", "rootMean": "to turn back"}, "Tazkirah": {"tr": "Tazkirah", "mean": "A reminder", "root": "ذ ك ر", "rootTr": "dh-k-r", "rootMean": "", "vref": "20:3", "vAr": "إِلَّا تَذْكِرَةًۭ لِّمَن يَخْشَىٰ", "vEn": "(But) (as) a reminder for (those) who fear", "vk": "Q"}, "Nazeer": {"tr": "Nazeer", "mean": "A warner", "root": "ن ذ ر", "rootTr": "n-dh-r", "rootMean": "", "vref": "41:4", "vAr": "بَشِيرًۭا وَنَذِيرًۭا فَأَعْرَضَ أَكْثَرُهُمْ", "vEn": "A giver of glad tidings and a warner but turn away most of them", "vk": "Q"}, "Muyasir": {"tr": "Muyassir", "say": "mu-yas-sir", "mean": "One who makes things easy", "vref": "54:17", "vAr": "وَلَقَدْ يَسَّرْنَا ٱلْقُرْءَانَ لِلذِّكْرِ", "vEn": "And We have made the Quran easy to remember.", "vk": "R", "root": "ي س ر", "rootTr": "y-s-r", "rootMean": "to be easy"}, "Aziz": {"tr": "Aziz", "mean": "Mighty; dear", "root": "ع ز ز", "rootTr": "ʿ-z-z", "rootMean": "", "vref": "41:41", "vAr": "وَإِنَّهُۥ لَكِتَـٰبٌ عَزِيزٌۭ", "vEn": "And indeed, it (is) surely a Book mighty", "vk": "Q"}, "Munib": {"tr": "Munib", "mean": "One who turns to God", "root": "ن و ب", "rootTr": "n-w-b", "rootMean": "to turn back", "vref": "50:33", "vAr": "مَّنْ خَشِىَ ٱلرَّحْمَـٰنَ", "vEn": "Who feared the Most Gracious", "vk": "Q"}, "Hukm": {"tr": "Hukm", "mean": "Judgment, wisdom", "root": "ح ك م", "rootTr": "ḥ-k-m", "rootMean": "wisdom, judgement", "vref": "13:37", "vAr": "وَكَذَٰلِكَ أَنزَلْنَـٰهُ حُكْمًا عَرَبِيًّۭا ۚ وَلَئِنِ", "vEn": "And thus We have revealed it (to be) a judgment of authority (in) Arabic And if", "vk": "Q"}, "Musaddiq": {"tr": "Musaddiq", "mean": "Confirming", "root": "ص د ق", "rootTr": "ṣ-d-q", "rootMean": "", "vref": "2:97", "vAr": "بِإِذْنِ ٱللَّهِ مُصَدِّقًۭا لِّمَا بَيْنَ", "vEn": "by (the) permission (of) Allah confirming what (was)", "vk": "Q"}, "Qawl": {"tr": "Qawl", "mean": "Word, speech", "root": "ق و ل", "rootTr": "q-w-l", "rootMean": "", "vref": "28:51", "vAr": "وَصَّلْنَا لَهُمُ ٱلْقَوْلَ لَعَلَّهُمْ يَتَذَكَّرُونَ", "vEn": "We have conveyed to them the Word so that they may remember", "vk": "Q"}, "Wahy": {"tr": "Wahy", "mean": "Revelation", "root": "و ح ي", "rootTr": "w-ḥ-y", "rootMean": "", "vref": "21:45", "vAr": "إِنَّمَآ أُنذِرُكُم بِٱلْوَحْىِ ۚ وَلَا يَسْمَعُ", "vEn": "Only I warn you by the revelation But not hear", "vk": "Q"}, "Tanzeel": {"tr": "Tanzeel", "mean": "Revelation sent down", "root": "ن ز ل", "rootTr": "n-z-l", "rootMean": "", "vref": "26:192", "vAr": "وَإِنَّهُۥ لَتَنزِيلُ رَبِّ ٱلْعَـٰلَمِينَ", "vEn": "And indeed, it surely, is a Revelation (of the) Lord (of) the worlds", "vk": "Q"}, "Mukarrama": {"tr": "Mukarrama", "mean": "Honoured", "root": "ك ر م", "rootTr": "k-r-m", "rootMean": "", "vref": "80:13", "vAr": "فِى صُحُفٍۢ مُّكَرَّمَةٍۢ", "vEn": "In sheets honored", "vk": "Q"}, "Qarb": {"tr": "Qarb (qurb)", "say": "qarb", "mean": "Nearness, closeness", "vref": "96:19", "vAr": "وَٱسْجُدْ وَٱقْتَرِب", "vEn": "Prostrate, and draw near.", "vk": "R", "root": "ق ر ب", "rootTr": "q-r-b", "rootMean": "to be near"}, "Islah": {"tr": "Islah", "mean": "Reform, improvement", "root": "ص ل ح", "rootTr": "ṣ-l-ḥ", "rootMean": "to set right", "vref": "11:88", "vAr": "أُرِيدُ إِلَّا ٱلْإِصْلَـٰحَ مَا ٱسْتَطَعْتُ ۚ", "vEn": "I intend except the reform as much as I am able as much as I am able", "vk": "Q"}, "Balagh": {"tr": "Balagh", "mean": "The message, and delivering it", "root": "ب ل غ", "rootTr": "b-l-gh", "rootMean": "", "vref": "14:52", "vAr": "هَـٰذَا بَلَـٰغٌۭ لِّلنَّاسِ وَلِيُنذَرُوا۟", "vEn": "This (is) a Message for the mankind that they may be warned", "vk": "Q"}, "Habl": {"tr": "Ḥabl", "say": "habl", "mean": "Rope, a bond to hold on to", "vref": "3:103", "vAr": "وَٱعْتَصِمُوا۟ بِحَبْلِ ٱللَّهِ جَمِيعًۭا", "vEn": "Hold firmly, all together, to the rope of Allah.", "vk": "Q", "root": "ح ب ل", "rootTr": "ḥ-b-l", "rootMean": "rope, bond"}, "Wird": {"tr": "Wird", "mean": "A daily recitation portion", "root": "و ر د", "rootTr": "w-r-d", "rootMean": "", "vref": "11:98", "vAr": "يَوْمَ ٱلْقِيَـٰمَةِ فَأَوْرَدَهُمُ ٱلنَّارَ ۖ وَبِئْسَ", "vEn": "(on the) Day (of) the Resurrection and lead them (into) the Fire And wretched", "vk": "Q"}, "Qayyim": {"tr": "Qayyim", "mean": "Upright, straight", "root": "ق و م", "rootTr": "q-w-m", "rootMean": "to stand", "vref": "18:2", "vAr": "قَيِّمًۭا لِّيُنذِرَ بَأْسًۭا", "vEn": "Straight to warn (of) a punishment", "vk": "Q"}, "Haqqul Yaqeen": {"tr": "Haqqul Yaqeen", "mean": "Certain truth", "root": "ح ق ق", "rootTr": "ḥ-q-q", "rootMean": "truth", "vref": "69:51", "vAr": "وَإِنَّهُۥ لَحَقُّ ٱلْيَقِينِ", "vEn": "And indeed, it (is) surely (the) truth (of) certainty", "vk": "Q"}, "Mutahhara": {"tr": "Mutahhara", "mean": "Purified", "root": "ط ه ر", "rootTr": "ṭ-h-r", "rootMean": "", "vref": "80:14", "vAr": "مَّرْفُوعَةٍۢ مُّطَهَّرَةٍۭ", "vEn": "Exalted purified", "vk": "Q"}, "Muhaymin": {"tr": "Muhaymin", "mean": "Guardian, watcher over", "root": "ه ي م ن", "rootTr": "h-y-m-n", "rootMean": "", "vref": "5:48", "vAr": "مِنَ ٱلْكِتَـٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم", "vEn": "of the Book and a guardian over it So judge", "vk": "Q"}, "Maknoon": {"tr": "Maknoon", "mean": "Well-guarded, hidden", "root": "ك ن ن", "rootTr": "k-n-n", "rootMean": "", "vref": "56:78", "vAr": "فِى كِتَـٰبٍۢ مَّكْنُونٍۢ", "vEn": "In a Book well-guarded", "vk": "Q"}, "Fasl": {"tr": "Fasl", "mean": "Decisive: the word that settles", "root": "ف ص ل", "rootTr": "f-ṣ-l", "rootMean": "to set out in detail", "vref": "86:13", "vAr": "إِنَّهُۥ لَقَوْلٌۭ فَصْلٌۭ", "vEn": "Indeed, it (is) surely a Word decisive", "vk": "Q"}, "Marfua": {"tr": "Marfua", "mean": "Exalted, raised high", "root": "ر ف ع", "rootTr": "r-f-ʿ", "rootMean": "", "vref": "80:14", "vAr": "مَّرْفُوعَةٍۢ مُّطَهَّرَةٍۭ", "vEn": "Exalted purified", "vk": "Q"}, "Mawiza": {"tr": "Mawiza", "mean": "Good counsel, admonition", "root": "و ع ظ", "rootTr": "w-ʿ-ẓ", "rootMean": "", "vref": "10:57", "vAr": "قَدْ جَآءَتْكُم مَّوْعِظَةٌۭ مِّن رَّبِّكُمْ", "vEn": "Verily has come to you an instruction from your Lord", "vk": "Q"}, "Munasiq": {"tr": "Munasiq", "mean": "Coordinator; one who arranges in order", "root": "ن س ق", "rootTr": "n-s-q", "rootMean": "", "orig": "Arabic word; not in the Quran"}, "Aliyy": {"tr": "Aliyy", "mean": "Exalted, high", "root": "ع ل و", "rootTr": "ʿ-l-w", "rootMean": "", "vref": "43:4", "vAr": "وَإِنَّهُۥ فِىٓ أُمِّ", "vEn": "And indeed, it (is) in (the) Mother", "vk": "Q"}, "Thaqil": {"tr": "Thaqil", "mean": "Weighty", "root": "ث ق ل", "rootTr": "th-q-l", "rootMean": "", "vref": "73:5", "vAr": "عَلَيْكَ قَوْلًۭا ثَقِيلًا", "vEn": "upon you a Word heavy", "vk": "Q"}, "Musahil": {"tr": "Musahhil", "say": "mu-sah-hil", "mean": "One who makes things easy", "orig": "Arabic word; not in the Quran", "root": "س ه ل", "rootTr": "s-h-l", "rootMean": "to be easy"}, "Islah-e-Quran": {"tr": "Islah-e-Quran", "mean": "Islah (reform, improvement) with the Quran", "root": "ص ل ح", "rootTr": "ṣ-l-ḥ", "rootMean": "to set right", "orig": "Urdu phrase"}, "Kalamullah": {"tr": "Kalamullah", "mean": "The Word of Allah", "root": "ك ل م", "rootTr": "k-l-m", "rootMean": "", "vref": "9:6", "vAr": "حَتَّىٰ يَسْمَعَ كَلَـٰمَ ٱللَّهِ ثُمَّ", "vEn": "until he hears (the) Words of Allah (the) Words of Allah Then", "vk": "Q"}, "Al-Kitab": {"tr": "Al-Kitab", "mean": "The Book", "root": "ك ت ب", "rootTr": "k-t-b", "rootMean": "to write", "vref": "2:2", "vAr": "ذَٰلِكَ ٱلْكِتَـٰبُ لَا رَيْبَ ۛ", "vEn": "That (is) the book no doubt", "vk": "Q"}, "Dualingo": {"tr": "Dualingo", "mean": "Dua (prayer) + lingo (language)", "root": "د ع و", "rootTr": "d-ʿ-w", "rootMean": "", "orig": "Coined name (dua + lingo)"}, "Sahl": {"tr": "Sahl", "mean": "Easy", "root": "س ه ل", "rootTr": "s-h-l", "rootMean": "to be easy", "orig": "Arabic word; not in the Quran"}, "Sahlah": {"tr": "Sahlah", "mean": "Easy (softer form)", "root": "س ه ل", "rootTr": "s-h-l", "rootMean": "to be easy", "orig": "Arabic word; not in the Quran"}, "Wasl": {"tr": "Wasl", "mean": "Connection", "root": "و ص ل", "rootTr": "w-ṣ-l", "rootMean": "to connect", "vref": "13:21", "vAr": "بِهِۦٓ أَن يُوصَلَ وَيَخْشَوْنَ رَبَّهُمْ", "vEn": "[for it] to be joined and fear their Lord", "vk": "R"}, "Sila": {"tr": "Sila", "mean": "Bond, connection", "root": "و ص ل", "rootTr": "w-ṣ-l", "rootMean": "to connect", "vref": "13:21", "vAr": "بِهِۦٓ أَن يُوصَلَ وَيَخْشَوْنَ رَبَّهُمْ", "vEn": "[for it] to be joined and fear their Lord", "vk": "R"}, "Lugha": {"tr": "Lugha", "mean": "Language", "root": "ل غ و", "rootTr": "l-gh-w", "rootMean": "", "orig": "Arabic word; not in the Quran"}, "Fattah": {"tr": "Fattah", "mean": "The Opener (a name of Allah)", "root": "ف ت ح", "rootTr": "f-t-ḥ", "rootMean": "to open", "vref": "34:26", "vAr": "رَبُّنَا ثُمَّ يَفْتَحُ بَيْنَنَا بِٱلْحَقِّ", "vEn": "our Lord then He will judge between us in truth", "vk": "Q"}, "Hadi": {"tr": "Hadi", "mean": "Guide", "root": "ه د ي", "rootTr": "h-d-y", "rootMean": "", "vref": "25:31", "vAr": "وَكَفَىٰ بِرَبِّكَ هَادِيًۭا وَنَصِيرًۭا", "vEn": "But sufficient is your Lord (as) a Guide and a Helper", "vk": "Q"}, "Latif": {"tr": "Latif", "mean": "Gentle, subtle", "root": "ل ط ف", "rootTr": "l-ṭ-f", "rootMean": "", "vref": "6:103", "vAr": "ٱلْأَبْصَـٰرَ ۖ وَهُوَ ٱللَّطِيفُ ٱلْخَبِيرُ", "vEn": "(all) the vision and He (is) the All-Subtle the All-Aware", "vk": "Q"}, "Rauf": {"tr": "Rauf", "mean": "Kind, compassionate", "root": "ر ا ف", "rootTr": "r-ʾ-f", "rootMean": "", "vref": "2:143", "vAr": "وَكَذَٰلِكَ جَعَلْنَـٰكُمْ أُمَّةًۭ", "vEn": "And thus We made you a community", "vk": "Q"}, "Munir": {"tr": "Munir", "mean": "Radiant, giving light", "root": "ن و ر", "rootTr": "n-w-r", "rootMean": "light", "vref": "25:61", "vAr": "تَبَارَكَ ٱلَّذِى جَعَلَ", "vEn": "Blessed is He Who has placed", "vk": "Q"}, "Asaan": {"tr": "Asaan", "mean": "Easy (Urdu)", "orig": "Urdu and Persian word"}, "Roshni": {"tr": "Roshni", "mean": "Light (Urdu)", "orig": "Urdu and Hindi word"}, "Samjho": {"tr": "Samjho", "mean": "\"Understand!\" (Urdu)", "orig": "Urdu and Hindi word"}, "Rishta": {"tr": "Rishta", "mean": "Bond, relationship (Urdu)", "orig": "Urdu and Hindi word"}, "Kholo": {"tr": "Kholo", "mean": "\"Open!\" (Urdu)", "orig": "Urdu and Hindi word"}, "Noori": {"tr": "Noori", "mean": "Full of light", "root": "ن و ر", "rootTr": "n-w-r", "rootMean": "light", "orig": "Urdu adjective from noor"}, "Quranly": {"tr": "Quranly", "mean": "Quran made into a brand", "root": "ق ر أ", "rootTr": "q-r-ʾ", "rootMean": "to read, recite", "orig": "Coined name"}, "Fahmi": {"tr": "Fahmi", "mean": "My understanding", "root": "ف ه م", "rootTr": "f-h-m", "rootMean": "", "vref": "21:79", "vAr": "فَفَهَّمْنَـٰهَا سُلَيْمَـٰنَ ۚ وَكُلًّا", "vEn": "And We gave understanding of it (to) Sulaiman and (to) each", "vk": "R"}, "Lumin": {"tr": "Lumin", "mean": "From lumen: light", "orig": "English, coined from Latin lumen"}, "Rooted": {"tr": "Rooted", "mean": "Firmly rooted (English)", "orig": "English word"}, "Root": {"tr": "Root", "mean": "Root (English)", "orig": "English word"}, "Hayya alas Salah": {"tr": "Hayya alas Salah", "mean": "\"Come to prayer\", from the call to prayer", "root": "ص ل و", "rootTr": "ṣ-l-w", "rootMean": "", "orig": "From the call to prayer; not in the Quran"}, "Hasan": {"tr": "Hasan", "mean": "Beautiful, good", "root": "ح س ن", "rootTr": "ḥ-s-n", "rootMean": "", "vref": "3:37", "vAr": "رَبُّهَا بِقَبُولٍ حَسَنٍۢ وَأَنۢبَتَهَا نَبَاتًا", "vEn": "her Lord with acceptance good and reared her  a rearing", "vk": "Q"}, "Tarseel": {"tr": "Tarsīl", "say": "tar-seel", "mean": "Sending, passing on", "orig": "Urdu word, from Arabic; not in the Quran", "root": "ر س ل", "rootTr": "r-s-l", "rootMean": "to send"}, "Warq": {"tr": "Warq", "mean": "Leaf, page", "root": "و ر ق", "rootTr": "w-r-q", "rootMean": "", "vref": "7:22", "vAr": "عَلَيْهِمَا مِن وَرَقِ ٱلْجَنَّةِ ۖ وَنَادَىٰهُمَا", "vEn": "over themselves from (the) leaves (of) the Garden And called them both", "vk": "Q"}, "Burq": {"tr": "Burq", "mean": "Lightning", "root": "ب ر ق", "rootTr": "b-r-q", "rootMean": "", "vref": "2:19", "vAr": "ظُلُمَـٰتٌۭ وَرَعْدٌۭ وَبَرْقٌۭ يَجْعَلُونَ أَصَـٰبِعَهُمْ", "vEn": "darkness[es] and thunder and lightning They put their fingers", "vk": "Q"}, "Rashada": {"tr": "Rashada", "say": "ra-sha-da", "mean": "To be rightly guided", "forms": "Rashada (was guided) · Rushd (right guidance) · Rashīd (rightly guided)", "vref": "72:10", "vAr": "أَمْ أَرَادَ بِهِمْ رَبُّهُمْ رَشَدًۭا", "vEn": "Or whether their Lord intends right guidance for them.", "vk": "Q", "root": "ر ش د", "rootTr": "r-sh-d", "rootMean": "to be rightly guided"}, "Mustaqeem": {"tr": "Mustaqeem", "mean": "Straight", "root": "ق و م", "rootTr": "q-w-m", "rootMean": "to stand", "vref": "1:6", "vAr": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ", "vEn": "Guide us (to) the path the straight", "vk": "Q"}, "Bashar": {"tr": "Bashar", "mean": "Human being", "root": "ب ش ر", "rootTr": "b-sh-r", "rootMean": "good news", "vref": "17:93", "vAr": "كُنتُ إِلَّا بَشَرًۭا رَّسُولًۭا", "vEn": "am I but a human a Messenger", "vk": "Q"}, "Miftah": {"tr": "Miftah", "mean": "Key", "root": "ف ت ح", "rootTr": "f-t-ḥ", "rootMean": "to open", "vref": "6:59", "vAr": "۞ وَعِندَهُۥ مَفَاتِحُ ٱلْغَيْبِ لَا", "vEn": "And with Him (are the) keys (of) the unseen no (one)", "vk": "R"}, "Iftah": {"tr": "Iftah", "mean": "\"Open!\"", "root": "ف ت ح", "rootTr": "f-t-ḥ", "rootMean": "to open", "vref": "7:89", "vAr": "تَوَكَّلْنَا ۚ رَبَّنَا ٱفْتَحْ بَيْنَنَا وَبَيْنَ", "vEn": "we put our trust Our Lord Decide between us and between", "vk": "Q"}, "Thulathi": {"tr": "Thulathi", "mean": "Three-letter, as in an Arabic root", "root": "ث ل ث", "rootTr": "th-l-th", "rootMean": "", "orig": "Arabic grammar term; not in the Quran"}, "Asl": {"tr": "Asl", "mean": "Root, origin", "root": "ا ص ل", "rootTr": "ʾ-ṣ-l", "rootMean": "root, origin", "vref": "14:24", "vAr": "كَشَجَرَةٍۢ طَيِّبَةٍ أَصْلُهَا ثَابِتٌۭ وَفَرْعُهَا", "vEn": "(is) like a tree good its root (is) firm and its branches", "vk": "Q"}, "Manba": {"tr": "Manba", "mean": "Source, spring", "root": "ن ب ع", "rootTr": "n-b-ʿ", "rootMean": "", "vref": "17:90", "vAr": "مِنَ ٱلْأَرْضِ يَنۢبُوعًا", "vEn": "from the earth a spring", "vk": "R"}, "Bunyad": {"tr": "Bunyad", "mean": "Foundation", "orig": "Urdu and Persian word"}, "Jazr": {"tr": "Jazr", "mean": "Root", "root": "ج ذ ر", "rootTr": "j-dh-r", "rootMean": "", "orig": "Arabic word; not in the Quran"}, "Qara'a": {"tr": "Qaraʾa", "say": "qa-ra-a", "mean": "To read, to recite", "forms": "Qaraʾa (read) · Iqraʾ (read!) · Qurʾān (the reading)", "vref": "96:1", "vAr": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ", "vEn": "Read, in the name of your Lord who created.", "vk": "Q", "root": "ق ر أ", "rootTr": "q-r-ʾ", "rootMean": "to read, recite"}, "Nawara": {"tr": "Nawara", "mean": "\"It shone\": the root of Noor", "root": "ن و ر", "rootTr": "n-w-r", "rootMean": "light", "vref": "24:35", "vAr": "۞ ٱللَّهُ نُورُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ", "vEn": "Allah (is the) Light (of) the heavens and the earth", "vk": "R"}, "Darasa": {"tr": "Darasa", "mean": "\"He studied\": the root of dars and madrasa", "root": "د ر س", "rootTr": "d-r-s", "rootMean": "to study", "vref": "6:105", "vAr": "ٱلْـَٔايَـٰتِ وَلِيَقُولُوا۟ دَرَسْتَ وَلِنُبَيِّنَهُۥ لِقَوْمٍۢ", "vEn": "the Signs that they (may) say You have studied and that We (may) make it clear for a people", "vk": "Q"}, "Alima": {"tr": "Alima", "mean": "\"He knew\": the root of ilm and alim", "root": "ع ل م", "rootTr": "ʿ-l-m", "rootMean": "", "vref": "2:60", "vAr": "عَيْنًۭا ۖ قَدْ عَلِمَ كُلُّ أُنَاسٍۢ", "vEn": "springs Indeed knew all (the) people", "vk": "Q"}, "Jama'a": {"tr": "Jama'a", "mean": "\"He gathered\"", "root": "ج م ع", "rootTr": "j-m-ʿ", "rootMean": "", "vref": "104:2", "vAr": "ٱلَّذِى جَمَعَ مَالًۭا وَعَدَّدَهُۥ", "vEn": "The one who collects wealth and counts it", "vk": "Q"}, "Rahama": {"tr": "Rahama", "mean": "\"He had mercy\"", "root": "ر ح م", "rootTr": "r-ḥ-m", "rootMean": "mercy", "vref": "11:43", "vAr": "إِلَّا مَن رَّحِمَ ۚ وَحَالَ بَيْنَهُمَا", "vEn": "except (on) whom He has mercy And came (in) between them", "vk": "Q"}, "Istiqamah": {"tr": "Istiqāmah", "say": "is-ti-qaa-mah", "mean": "Steadfastness, staying on course", "vref": "41:30", "vAr": "إِنَّ ٱلَّذِينَ قَالُوا۟ رَبُّنَا ٱللَّهُ ثُمَّ ٱسْتَقَـٰمُوا۟", "vEn": "Those who say \"Our Lord is Allah\" and then stay steadfast.", "vk": "R", "root": "ق و م", "rootTr": "q-w-m", "rootMean": "to stand"}, "Riyaz": {"tr": "Riyaz", "mean": "Practice, discipline", "root": "ر و ض", "rootTr": "r-w-ḍ", "rootMean": "", "orig": "Urdu word"}, "Dars": {"tr": "Dars", "mean": "Lesson", "root": "د ر س", "rootTr": "d-r-s", "rootMean": "to study", "vref": "68:37", "vAr": "كِتَـٰبٌۭ فِيهِ تَدْرُسُونَ", "vEn": "a book wherein you learn", "vk": "R"}, "Takrar": {"tr": "Takrar", "mean": "Repetition", "root": "ك ر ر", "rootTr": "k-r-r", "rootMean": "", "orig": "Urdu word"}, "Aadat": {"tr": "Aadat", "mean": "Habit", "root": "ع و د", "rootTr": "ʿ-w-d", "rootMean": "", "orig": "Urdu word"}, "Manara": {"tr": "Manara", "mean": "Lighthouse, minaret", "root": "ن و ر", "rootTr": "n-w-r", "rootMean": "light", "orig": "Arabic word; not in the Quran"}, "Raahi": {"tr": "Raahi", "mean": "Traveller (Urdu)", "orig": "Urdu word"}, "Raah": {"tr": "Raah", "mean": "Path (Urdu and Persian)", "orig": "Urdu and Persian word"}, "Raasta": {"tr": "Raasta", "mean": "Road, way (Urdu)", "orig": "Urdu word"}, "Musafir": {"tr": "Musafir", "mean": "Traveller", "root": "س ف ر", "rootTr": "s-f-r", "rootMean": "to travel", "vref": "2:184", "vAr": "أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ", "vEn": "or on a journey then a prescribed number of", "vk": "R"}, "Safar": {"tr": "Safar", "mean": "Journey", "root": "س ف ر", "rootTr": "s-f-r", "rootMean": "to travel", "vref": "2:184", "vAr": "أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ", "vEn": "or on a journey then a prescribed number of", "vk": "Q"}, "Rahbar": {"tr": "Rahbar", "mean": "Guide (Persian and Urdu)", "orig": "Urdu and Persian word"}, "Rahnuma": {"tr": "Rahnuma", "mean": "Guide (Urdu)", "orig": "Urdu and Persian word"}, "Tariqa": {"tr": "Tariqa", "mean": "Way, method", "root": "ط ر ق", "rootTr": "ṭ-r-q", "rootMean": "", "vref": "20:104", "vAr": "يَقُولُ أَمْثَلُهُمْ طَرِيقَةً إِن لَّبِثْتُمْ", "vEn": "will say (the) best of them (in) conduct Not you remained", "vk": "Q"}, "Sharia": {"tr": "Sharia", "mean": "A path to water; Islamic law", "root": "ش ر ع", "rootTr": "sh-r-ʿ", "rootMean": "", "vref": "45:18", "vAr": "جَعَلْنَـٰكَ عَلَىٰ شَرِيعَةٍۢ مِّنَ ٱلْأَمْرِ", "vEn": "We put you on an ordained way of the matter", "vk": "Q"}, "Najd": {"tr": "Najd", "mean": "Highland", "root": "ن ج د", "rootTr": "n-j-d", "rootMean": "", "vref": "90:10", "vAr": "وَهَدَيْنَـٰهُ ٱلنَّجْدَيْنِ", "vEn": "And shown him the two ways", "vk": "Q"}, "Aql": {"tr": "Aql", "mean": "Reason, intellect", "root": "ع ق ل", "rootTr": "ʿ-q-l", "rootMean": "", "vref": "2:44", "vAr": "ٱلْكِتَـٰبَ ۚ أَفَلَا تَعْقِلُونَ", "vEn": "the Book Then, will not you use reason", "vk": "R"}, "Fikr": {"tr": "Fikr", "mean": "Thought", "root": "ف ك ر", "rootTr": "f-k-r", "rootMean": "", "vref": "3:191", "vAr": "وَعَلَىٰ جُنُوبِهِمْ وَيَتَفَكَّرُونَ فِى خَلْقِ", "vEn": "and on their sides and they reflect on (the) creation", "vk": "R"}, "Ghaur": {"tr": "Ghaur", "mean": "Deep reflection (Urdu)", "root": "غ و ر", "rootTr": "gh-w-r", "rootMean": "", "vref": "67:30", "vAr": "أَصْبَحَ مَآؤُكُمْ غَوْرًۭا فَمَن يَأْتِيكُم", "vEn": "becomes your water sunken then who could bring you", "vk": "Q"}, "Marjan": {"tr": "Marjan", "mean": "Coral", "root": "م ر ج", "rootTr": "m-r-j", "rootMean": "", "vref": "55:22", "vAr": "مِنْهُمَا ٱللُّؤْلُؤُ وَٱلْمَرْجَانُ", "vEn": "from both of them the pearl and the coral", "vk": "Q"}, "Rasikh": {"tr": "Rasikh", "mean": "Firmly rooted in knowledge", "root": "ر س خ", "rootTr": "r-s-kh", "rootMean": "", "vref": "3:7", "vAr": "إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ", "vEn": "except Allah And those firm in [the] knowledge", "vk": "Q"}, "Bahr": {"tr": "Bahr", "mean": "Sea, ocean", "root": "ب ح ر", "rootTr": "b-ḥ-r", "rootMean": "", "vref": "18:109", "vAr": "لَّوْ كَانَ ٱلْبَحْرُ مِدَادًۭا لِّكَلِمَـٰتِ", "vEn": "If were the sea ink for (the) Words", "vk": "Q"}, "Ameeq": {"tr": "Ameeq", "mean": "Deep", "root": "ع م ق", "rootTr": "ʿ-m-q", "rootMean": "", "vref": "22:27", "vAr": "كُلِّ فَجٍّ عَمِيقٍۢ", "vEn": "every mountain highway distant", "vk": "Q"}, "Tahqiq": {"tr": "Tahqiq", "mean": "Research, investigation", "root": "ح ق ق", "rootTr": "ḥ-q-q", "rootMean": "truth", "orig": "Arabic and Urdu word; not in the Quran"}, "Lu'lu": {"tr": "Lu'lu", "mean": "Pearl", "root": "ل ؤ ل ؤ", "rootTr": "l-ؤ-l-ؤ", "rootMean": "", "vref": "55:22", "vAr": "يَخْرُجُ مِنْهُمَا ٱللُّؤْلُؤُ وَٱلْمَرْجَانُ", "vEn": "Come forth from both of them the pearl and the coral", "vk": "Q"}, "Gehrai": {"tr": "Gehrai", "mean": "Depth (Urdu)", "orig": "Urdu word"}, "Ghawwas": {"tr": "Ghawwas", "mean": "Diver", "root": "غ و ص", "rootTr": "gh-w-ṣ", "rootMean": "", "vref": "38:37", "vAr": "كُلَّ بَنَّآءٍۢ وَغَوَّاصٍۢ", "vEn": "every builder and diver", "vk": "Q"}, "Tilawat": {"tr": "Tilāwat", "say": "ti-laa-wat", "mean": "Recitation of the Quran", "vref": "2:121", "vAr": "يَتْلُونَهُۥ حَقَّ تِلَاوَتِهِۦٓ", "vEn": "They recite it as it truly should be recited.", "vk": "Q", "root": "ت ل و", "rootTr": "t-l-w", "rootMean": "to recite"}, "Yaqrau": {"tr": "Yaqraʾu", "say": "yaq-ra-u", "mean": "Reads, is reading", "forms": "Yaqraʾu (he reads) · Taqraʾu (she reads / you read) · Naqraʾu (we read)", "vref": "17:71", "vAr": "فَأُو۟لَـٰٓئِكَ يَقْرَءُونَ كِتَـٰبَهُمْ", "vEn": "Those will read their record.", "vk": "R", "root": "ق ر أ", "rootTr": "q-r-ʾ", "rootMean": "to read, recite"}, "Li-Naqra": {"tr": "Li-naqraʾa", "say": "li-naq-ra-a", "mean": "So that we may read", "forms": "Naqraʾu (we read) · Li-naqraʾa (so we may read) · Iqraʾ (read!)", "vref": "17:93", "vAr": "حَتَّىٰ تُنَزِّلَ عَلَيْنَا كِتَـٰبًۭا نَّقْرَؤُهُۥ", "vEn": "Until you send down to us a book we can read.", "vk": "R", "root": "ق ر أ", "rootTr": "q-r-ʾ", "rootMean": "to read, recite"}, "Tadaruj": {"tr": "Tadaruj", "mean": "Progression: moving up step by step", "root": "د ر ج", "rootTr": "d-r-j", "rootMean": "step, rank"}, "Tadreej": {"tr": "Tadreej", "mean": "Gradual: the Urdu word in \"ba-tadreej\" (step by step)", "root": "د ر ج", "rootTr": "d-r-j", "rootMean": "step, rank"}, "Daraja": {"tr": "Daraja", "mean": "Level, grade: the Urdu \"darja\" (class) everyone knows", "root": "د ر ج", "rootTr": "d-r-j", "rootMean": "step, rank"}, "Darajat": {"tr": "Darajāt", "say": "da-ra-jaat", "mean": "Ranks, levels", "vref": "58:11", "vAr": "يَرْفَعِ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ مِنكُمْ وَٱلَّذِينَ أُوتُوا۟ ٱلْعِلْمَ دَرَجَـٰتٍۢ", "vEn": "Allah raises in rank those of you who believe and those given knowledge.", "vk": "Q", "root": "د ر ج", "rootTr": "d-r-j", "rootMean": "step, rank"}, "Madarij": {"tr": "Madarij", "mean": "Ascending steps, stages", "root": "د ر ج", "rootTr": "d-r-j", "rootMean": "step, rank"}};
-const WEB={};
-const ROOT={"Rehal": "رحل", "Fataha": "فتح", "Idraak": "درك", "Qatra": "قطر", "Ajab": "عجب", "Mufassal": "فصل", "Samajh": "H:samajh", "Basira": "بصر", "Baab": "بوب", "Usul": "اصل", "Kataba": "كتب", "Shajra": "شجر", "Qareeb": "قرب", "Mashq": "مشق", "Yusr": "يسر", "Mahfooz": "حفظ", "Hikmah": "حكم", "Iqtarib": "قرب", "Rahma": "رحم", "Burhan": "برهن", "Haqq": "حقق", "Bushra": "بشر", "Rooh": "روح", "Hakeem": "حكم", "Tibyan": "بين", "La Rayb": "ريب", "Waseela": "وسل", "Hudhud": "هدهد", "Ababeel": "ابل", "Kitab": "كتب", "Basair": "بصر", "Basheer": "بشر", "Tafseel": "فصل", "Azeem": "عظم", "Muhkam": "حكم", "Wasi": "وسع", "Dawam": "دوم", "Aneeb": "نوب", "Tazkirah": "ذكر", "Nazeer": "نذر", "Muyasir": "يسر", "Aziz": "عزز", "Munib": "نوب", "Hukm": "حكم", "Musaddiq": "صدق", "Qawl": "قول", "Wahy": "وحي", "Tanzeel": "نزل", "Mukarrama": "كرم", "Qarb": "قرب", "Islah": "صلح", "Balagh": "بلغ", "Habl": "حبل", "Wird": "ورد", "Qayyim": "قوم", "Haqqul Yaqeen": "حقق", "Mutahhara": "طهر", "Muhaymin": "هيمن", "Maknoon": "كنن", "Fasl": "فصل", "Marfua": "رفع", "Mawiza": "وعظ", "Munasiq": "نسق", "Aliyy": "علو", "Thaqil": "ثقل", "Musahil": "سهل", "Islah-e-Quran": "صلح", "Kalamullah": "كلم", "Al-Kitab": "كتب", "Dualingo": "دعو", "Sahl": "سهل", "Sahlah": "سهل", "Wasl": "وصل", "Sila": "وصل", "Lugha": "لغو", "Fattah": "فتح", "Hadi": "هدي", "Latif": "لطف", "Rauf": "راف", "Munir": "نور", "Asaan": "P:asaan", "Roshni": "P:roshan", "Samjho": "H:samajh", "Rishta": "P:rishta", "Kholo": "H:khol", "Noori": "نور", "Quranly": "قرا", "Fahmi": "فهم", "Lumin": "E:lumen", "Rooted": "E:root", "Root": "E:root", "Hayya alas Salah": "صلو", "Hasan": "حسن", "Tarseel": "رسل", "Warq": "ورق", "Burq": "برق", "Rashada": "رشد", "Mustaqeem": "قوم", "Bashar": "بشر", "Miftah": "فتح", "Iftah": "فتح", "Thulathi": "ثلث", "Asl": "اصل", "Manba": "نبع", "Bunyad": "P:bunyad", "Jazr": "جذر", "Qara'a": "قرا", "Nawara": "نور", "Darasa": "درس", "Alima": "علم", "Jama'a": "جمع", "Rahama": "رحم", "Istiqamah": "قوم", "Riyaz": "روض", "Dars": "درس", "Takrar": "كرر", "Aadat": "عود", "Manara": "نور", "Raahi": "P:raah", "Raah": "P:raah", "Raasta": "P:raah", "Musafir": "سفر", "Safar": "سفر", "Rahbar": "P:raah", "Rahnuma": "P:raah", "Tariqa": "طرق", "Sharia": "شرع", "Najd": "نجد", "Aql": "عقل", "Fikr": "فكر", "Ghaur": "غور", "Marjan": "مرج", "Rasikh": "رسخ", "Bahr": "بحر", "Ameeq": "عمق", "Tahqiq": "حقق", "Lu'lu": "لؤلؤ", "Gehrai": "H:gehra", "Ghawwas": "غوص", "Tilawat": "تلو", "Yaqrau": "قرا", "Li-Naqra": "قرا", "Tadaruj": "درج", "Tadreej": "درج", "Daraja": "درج", "Darajat": "درج", "Madarij": "درج"};
-const GL={'P:raah':'Persian rāh: path','فتح':'to open','حكم':'wisdom, judgement','نور':'light','فصل':'to separate, set out in detail','كتب':'to write','قرب':'to be near','حقق':'truth, to verify','بشر':'good news; human','قوم':'to stand, be upright','سهل':'easy','H:samajh':'Urdu and Hindi samajh: understand','بصر':'sight, insight','اصل':'root, origin','يسر':'ease','رحم':'mercy','نوب':'to turn back to God','صلح':'to set right','وصل':'to connect','قرا':'to read','E:root':'English root','درس':'to study','سفر':'to travel','درج':'step, rank, level'};
-const RCNT={};for(const k of Object.values(ROOT))RCNT[k]=(RCNT[k]||0)+1;
-const rkind=k=>!k?4:k.startsWith('E:')?2:k.startsWith('P:')||k.startsWith('H:')?1:/^[\u0600-\u06FF]/.test(k)?0:3;
-const rlabel=k=>k.includes(':')?(GL[k]||k.slice(2)):`Root ${[...k].join(' ')}`;
-const KINDS=['Other Arabic roots: one name each','Urdu, Persian and Hindi words','English words','Coined'];
-const WV={H:['r','Web: conflict'],M:['o','Web: check'],L:['g','Web: clear']};
-const rf=n=>RF[n]?`<span class="rf">${esc(RF[n]).replace(/([\u0600-\u06FF](?: [\u0600-\u06FF])+)/g,'<span class="ra" lang="ar">$1</span>')}</span>`:'';
-const MEAN=Object.fromEntries(S),ALL=S.map(s=>s[0]),ALLSET=new Set(ALL),$=id=>document.getElementById(id);
-let HID=new Set(["Rehal", "Qatra", "Ajab", "Mufassal", "Samajh", "Basira", "Baab", "Usul", "Kataba", "Shajra", "Qareeb", "Yusr", "Mahfooz", "Hikmah", "Iqtarib", "Rahma", "Burhan", "Haqq", "Bushra", "Rooh", "Hakeem", "La Rayb", "Hudhud", "Ababeel", "Kitab", "Tafseel", "Azeem", "Muhkam", "Wasi", "Tazkirah", "Nazeer", "Aziz", "Munib", "Hukm", "Musaddiq", "Qawl", "Wahy", "Tanzeel", "Mukarrama", "Islah", "Balagh", "Wird", "Qayyim", "Haqqul Yaqeen", "Mutahhara", "Muhaymin", "Maknoon", "Fasl", "Marfua", "Mawiza", "Munasiq", "Aliyy", "Thaqil", "Islah-e-Quran", "Kalamullah", "Al-Kitab", "Dualingo", "Sahl", "Sahlah", "Wasl", "Sila", "Lugha", "Fattah", "Hadi", "Latif", "Rauf", "Munir", "Asaan", "Roshni", "Samjho", "Rishta", "Kholo", "Noori", "Quranly", "Fahmi", "Lumin", "Rooted", "Root", "Hayya alas Salah", "Hasan", "Warq", "Burq", "Mustaqeem", "Bashar", "Miftah", "Iftah", "Thulathi", "Asl", "Manba", "Bunyad", "Jazr", "Nawara", "Darasa", "Alima", "Jama'a", "Rahama", "Riyaz", "Dars", "Takrar", "Aadat", "Manara", "Raahi", "Raah", "Raasta", "Musafir", "Safar", "Rahbar", "Rahnuma", "Tariqa", "Sharia", "Najd", "Aql", "Fikr", "Ghaur", "Marjan", "Rasikh", "Bahr", "Ameeq", "Tahqiq", "Lu'lu", "Gehrai", "Ghawwas", "Tilawat", "Tadaruj", "Tadreej", "Daraja", "Darajat", "Madarij"]),N=ALL.length;
-const SCORE=Object.fromEntries(C.map(d=>[d[0],d[4]]));
-const shuf=o=>{for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}return o};
-
-const fresh=()=>{const o=shuf(ALL.filter(n=>!HID.has(n)));return{rid:Math.random().toString(36).slice(2,10)+Date.now().toString(36),lang:'',region:'',script:'',order:o,champ:o[0],side:'L',next:1,picks:[],why:'',veto:'',suggest:'',started:false}};
-let A=fresh();
-try{const s=JSON.parse(localStorage.getItem('qnDuel')||'null');if(s&&Array.isArray(s.order)&&s.order.length>1&&s.order.every(n=>ALLSET.has(n))&&ALLSET.has(s.champ))A=s}catch(e){}
-if(A.order.some(n=>HID.has(n))||!A.rid)A=Object.assign(A.order.some(n=>HID.has(n))?fresh():A,{rid:A.rid||Math.random().toString(36).slice(2,10)+Date.now().toString(36)});
-N=A.order.length;
-function applyHidden(){
- const old=A.order.length,finished=A.started&&A.next>=old;
- if(finished){N=old;return}
- const shown=ALL.filter(n=>!HID.has(n));
- if(!A.started){let o=A.order.filter(n=>!HID.has(n));for(const n of shuf(shown.filter(n=>!o.includes(n))))o.splice(Math.floor(Math.random()*(o.length+1)),0,n);
-  Object.assign(A,{order:o,champ:o[0],side:'L',next:1,picks:[]})}
- else{const seen=A.order.slice(0,A.next),rest=A.order.slice(A.next).filter(n=>!HID.has(n));
-  for(const n of shuf(shown.filter(n=>!seen.includes(n)&&!rest.includes(n))))rest.splice(Math.floor(Math.random()*(rest.length+1)),0,n);
-  A.order=[...seen,...rest]}
- N=A.order.length;$('total').textContent=shown.length;keep();
- if(!busy)render(false);
-}
-const keep=()=>{try{localStorage.setItem('qnDuel',JSON.stringify(A))}catch(e){}};
-
-let busy=false;
-$('total').textContent=N;
-const stage=s=>{for(const x of ['start','duel','end'])$('s-'+x).classList.toggle('on',x===s)};
-let fbT=0;const fb=(t,ok)=>{$('fbt').textContent=t;$('fb').className='fb show '+(ok?'ok':'no');clearTimeout(fbT);fbT=setTimeout(()=>$('fb').classList.remove('show'),6000)};
-$('fbx').addEventListener('click',()=>$('fb').classList.remove('show'));
-
-for(const el of document.querySelectorAll('.tiles[data-k]')){const k=el.dataset.k;el.innerHTML=OPT[k].map(o=>`<button type="button" class="tile" aria-pressed="false" data-o="${esc(o)}">${esc(o)}</button>`).join('')}
-const paintTiles=()=>{for(const el of document.querySelectorAll('.tiles[data-k]'))for(const b of el.children)b.setAttribute('aria-pressed',A[el.dataset.k]===b.dataset.o)};
-$('s-start').addEventListener('click',e=>{const b=e.target.closest('.tile');if(!b)return;const k=b.closest('.tiles').dataset.k;A[k]=A[k]===b.dataset.o?'':b.dataset.o;keep();paintTiles()});
-$('go').addEventListener('click',()=>{if(!A.lang){$('err0').textContent='Please choose your first language.';return}A.started=true;keep();render(true);scrollTo(0,0)});
-
-const face=n=>AR[n]?`<span class="arw" lang="ar">${esc(AR[n])}</span><span class="nm">${esc(n)}</span>`:`<span class="nm big">${esc(n)}</span>`;
-const cardBody=n=>{const c=CARD[n]||{tr:n,mean:MEAN[n]};
- const top=`${AR[n]?`<span class="arw" lang="ar">${esc(AR[n])}</span>`:''}<span class="nm${AR[n]?'':' big'}">${esc(c.tr||n)}</span>${c.say?`<span class="say">say: ${esc(c.say)}</span>`:''}<span class="mn">${esc(c.mean||MEAN[n])}</span>${c.forms?`<span class="frm">${esc(c.forms)}</span>`:''}`;
- const rt=c.root?`<span class="cx rt"><span class="cxk">Three-letter root</span><span class="ra" lang="ar" dir="rtl">${c.root.split(' ').map(x=>`<span>${esc(x)}</span>`).join('')}</span><span class="rtt">${esc(c.rootTr||'')}${c.rootMean?` · ${esc(c.rootMean)}`:''}</span></span>`:'';
- const vs=c.vref?`<span class="cx vs"><span class="cxk">${c.vk==='Q'?'In the Quran':'Same root in the Quran'} · ${esc(c.vref)}</span><span class="va" lang="ar" dir="rtl">${esc(c.vAr||'')}</span><span class="ve">“${esc(c.vEn||'')}”</span></span>`:(c.orig?`<span class="cx org">${esc(c.orig)}</span>`:'');
- return `${top}<span class="ctx">${rt}${vs}</span>`};
-const fill=(el,n,anim)=>{el.dataset.n=n;el.className='card'+(anim?' enter':'');el.innerHTML=cardBody(n)};
-function header(){const done=Math.min(A.next-1,N-1);$('pf').style.width=(A.started?done/(N-1)*100:0)+'%';$('pill').textContent=`${done} / ${N-1}`;$('undo').disabled=!A.picks.length}
-function render(anim){
- paintTiles();header();
- for(const el of document.querySelectorAll('[data-t]'))if(document.activeElement!==el)el.value=A[el.dataset.t]||'';
- if(!A.started){stage('start');return}
- if(A.next>=N){stage('end');ending();return}
- stage('duel');
- const ch=A.order[A.next],side=A.side||'L',[l,r]=side==='L'?[A.champ,ch]:[ch,A.champ];
- fill($('cA'),l,anim===true||anim==='L');fill($('cB'),r,anim===true||anim==='R');
-}
-function choose(el){
- if(busy||A.next>=N)return;busy=true;
- const n=el.dataset.n,other=el===$('cA')?$('cB'):$('cA');
- el.classList.add('sel');other.classList.add('out');
- const cs=el===$('cA')?'L':'R';
- setTimeout(()=>{A.picks.push([n,other.dataset.n,A.champ,A.side||'L']);A.champ=n;A.side=cs;A.next++;keep();render(cs==='L'?'R':'L');busy=false;if(A.next>=N&&!A.autoSent){A.autoSent=true;keep();sendForm().catch(()=>{A.autoSent=false;keep()})}},260);
-}
-$('cA').addEventListener('click',e=>choose(e.currentTarget));$('cB').addEventListener('click',e=>choose(e.currentTarget));
-addEventListener('keydown',e=>{if(!$('s-duel').classList.contains('on')||e.target.closest('input,textarea'))return;if(e.key==='ArrowLeft'){e.preventDefault();choose($('cA'))}if(e.key==='ArrowRight'){e.preventDefault();choose($('cB'))}});
-$('undo').addEventListener('click',()=>{const p=A.picks.pop();if(!p)return;A.champ=p[2];A.side=p[3]||'L';A.next--;keep();render(true)});
-$('restart').addEventListener('click',()=>{const k={lang:A.lang,region:A.region,script:A.script};A=Object.assign(fresh(),k,{started:true});keep();render(true);scrollTo(0,0)});
-
-const wins=()=>{const w={};for(const [a] of A.picks)w[a]=(w[a]||0)+1;return w};
-const top5=()=>{const w=wins();return [A.champ,...Object.entries(w).filter(([n])=>n!==A.champ).sort((a,b)=>b[1]-a[1]).map(x=>x[0])].slice(0,5)};
-function ending(){
- $('win').innerHTML=`<div class="k">Your winner</div><div class="card wcard">${cardBody(A.champ)}</div>`;
- const w=wins();$('top5').innerHTML=top5().map((n,i)=>`<li><b>${i+1}</b><span>${esc(n)}</span>${AR[n]?`<i lang="ar">${esc(AR[n])}</i>`:''}<em>${w[n]||0} ${(w[n]||0)===1?'win':'wins'}</em></li>`).join('');
-}
-$('s-end').addEventListener('input',e=>{const t=e.target;if(t.dataset.t){A[t.dataset.t]=t.value.slice(0,1500);keep()}});
-
-const summary=()=>[`Quran app naming survey`,`Language: ${A.lang}`,`Region: ${A.region}`,`Arabic script: ${A.script}`,`Winner: ${A.champ}`,`Top five: ${top5().join(', ')}`,`Why: ${A.why}`,`Felt wrong: ${A.veto}`,`Suggestion: ${A.suggest}`,`All picks (winner > loser): ${A.picks.map(p=>p[0]+'>'+p[1]).join('; ')}`].join('\n');
-($('copyMine')||{addEventListener(){}}).addEventListener('click',async()=>{try{await navigator.clipboard.writeText(summary());fb('Copied! Paste it into a message to whoever sent you this link.',1)}catch(e){fb('Your browser blocked copying.',0)}});
-
-let db=null,uid=null,owner=false,saving=false;
-const payload=()=>({rid:A.rid,lang:A.lang,region:A.region,script:A.script,champ:A.champ,picks:A.picks.map(p=>[p[0],p[1]]),done:A.next>=N,top5:A.next>=N?top5():[],why:A.why,veto:A.veto,suggest:A.suggest,at:new Date().toISOString()});
-async function save(quiet){if(!db||!uid||saving)return false;saving=true;try{await db.doc('responses/'+uid).set(payload());saving=false;return true}catch(e){saving=false;if(!quiet)throw e;return false}}
+const NAMES=["Fataha", "Idraak", "Mashq", "Tibyan", "Waseela", "Dawam", "Aneeb", "Muyasir", "Qarb", "Habl", "Musahil", "Tarseel", "Rashada", "Qara'a", "Yaqrau", "Li-Naqra"];
+const AR={"Fataha": "فَتَحَ", "Idraak": "إِدْرَاك", "Mashq": "مَشْق", "Tibyan": "تِبْيَان", "Waseela": "وَسِيلَة", "Dawam": "دَوَام", "Aneeb": "أُنِيب", "Muyasir": "مُيَسِّر", "Qarb": "قَرْب", "Habl": "حَبْل", "Musahil": "مُسَهِّل", "Tarseel": "ترسیل", "Rashada": "رَشَدَ", "Qara'a": "قَرَأَ", "Yaqrau": "يقرأ", "Li-Naqra": "لِنَقْرَأ"};
+const CARD={"Fataha": {"tr": "Fataḥa", "say": "fa-ta-ha", "mean": "To open", "forms": "Fataḥa (opened) · Iftaḥ (open!) · Fatḥ (an opening)", "vref": "48:1", "vAr": "إِنَّا فَتَحْنَا لَكَ فَتْحًۭا مُّبِينًۭا", "vEn": "Indeed, We have opened for you a clear opening.", "vk": "Q", "root": "ف ت ح", "rootTr": "f-t-ḥ", "rootMean": "to open"}, "Idraak": {"tr": "Idrāk", "say": "id-raak", "mean": "Comprehension: grasping something fully", "vref": "6:103", "vAr": "لَّا تُدْرِكُهُ ٱلْأَبْصَـٰرُ وَهُوَ يُدْرِكُ ٱلْأَبْصَـٰرَ", "vEn": "No vision can grasp Him, but He grasps all vision.", "vk": "R", "root": "د ر ك", "rootTr": "d-r-k", "rootMean": "to reach, grasp"}, "Mashq": {"tr": "Mashq", "say": "mashq", "mean": "Practice, drill: the Urdu word for practising writing", "orig": "Urdu and Persian word, from Arabic", "root": "م ش ق", "rootTr": "m-sh-q", "rootMean": "to practise writing"}, "Tibyan": {"tr": "Tibyān", "say": "tib-yaan", "mean": "A clear explanation", "vref": "16:89", "vAr": "وَنَزَّلْنَا عَلَيْكَ ٱلْكِتَـٰبَ تِبْيَـٰنًۭا لِّكُلِّ شَىْءٍۢ", "vEn": "We sent down to you the Book as a clear explanation of all things.", "vk": "Q", "root": "ب ي ن", "rootTr": "b-y-n", "rootMean": "to be clear"}, "Waseela": {"tr": "Wasīla", "say": "wa-see-la", "mean": "A means, a way to reach something", "vref": "5:35", "vAr": "وَٱبْتَغُوٓا۟ إِلَيْهِ ٱلْوَسِيلَةَ", "vEn": "And seek the means of reaching Him.", "vk": "Q", "root": "و س ل", "rootTr": "w-s-l", "rootMean": "to seek a means"}, "Dawam": {"tr": "Dawām", "say": "da-waam", "mean": "Constancy, keeping at it", "vref": "70:23", "vAr": "ٱلَّذِينَ هُمْ عَلَىٰ صَلَاتِهِمْ دَآئِمُونَ", "vEn": "Those who are constant in their prayer.", "vk": "R", "root": "د و م", "rootTr": "d-w-m", "rootMean": "to last"}, "Aneeb": {"tr": "Unīb", "say": "u-neeb", "mean": "I turn (back to God)", "forms": "Unību (I turn) · Munīb (one who turns) · Inābah (turning back)", "vref": "11:88", "vAr": "عَلَيْهِ تَوَكَّلْتُ وَإِلَيْهِ أُنِيبُ", "vEn": "In Him I trust, and to Him I turn.", "vk": "Q", "root": "ن و ب", "rootTr": "n-w-b", "rootMean": "to turn back"}, "Muyasir": {"tr": "Muyassir", "say": "mu-yas-sir", "mean": "One who makes things easy", "vref": "54:17", "vAr": "وَلَقَدْ يَسَّرْنَا ٱلْقُرْءَانَ لِلذِّكْرِ", "vEn": "And We have made the Quran easy to remember.", "vk": "R", "root": "ي س ر", "rootTr": "y-s-r", "rootMean": "to be easy"}, "Qarb": {"tr": "Qarb (qurb)", "say": "qarb", "mean": "Nearness, closeness", "vref": "96:19", "vAr": "وَٱسْجُدْ وَٱقْتَرِب", "vEn": "Prostrate, and draw near.", "vk": "R", "root": "ق ر ب", "rootTr": "q-r-b", "rootMean": "to be near"}, "Habl": {"tr": "Ḥabl", "say": "habl", "mean": "Rope, a bond to hold on to", "vref": "3:103", "vAr": "وَٱعْتَصِمُوا۟ بِحَبْلِ ٱللَّهِ جَمِيعًۭا", "vEn": "Hold firmly, all together, to the rope of Allah.", "vk": "Q", "root": "ح ب ل", "rootTr": "ḥ-b-l", "rootMean": "rope, bond"}, "Musahil": {"tr": "Musahhil", "say": "mu-sah-hil", "mean": "One who makes things easy", "orig": "Arabic word; not in the Quran", "root": "س ه ل", "rootTr": "s-h-l", "rootMean": "to be easy"}, "Tarseel": {"tr": "Tarsīl", "say": "tar-seel", "mean": "Sending, passing on", "orig": "Urdu word, from Arabic; not in the Quran", "root": "ر س ل", "rootTr": "r-s-l", "rootMean": "to send"}, "Rashada": {"tr": "Rashada", "say": "ra-sha-da", "mean": "To be rightly guided", "forms": "Rashada (was guided) · Rushd (right guidance) · Rashīd (rightly guided)", "vref": "72:10", "vAr": "أَمْ أَرَادَ بِهِمْ رَبُّهُمْ رَشَدًۭا", "vEn": "Or whether their Lord intends right guidance for them.", "vk": "Q", "root": "ر ش د", "rootTr": "r-sh-d", "rootMean": "to be rightly guided"}, "Qara'a": {"tr": "Qaraʾa", "say": "qa-ra-a", "mean": "To read, to recite", "forms": "Qaraʾa (read) · Iqraʾ (read!) · Qurʾān (the reading)", "vref": "96:1", "vAr": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ", "vEn": "Read, in the name of your Lord who created.", "vk": "Q", "root": "ق ر أ", "rootTr": "q-r-ʾ", "rootMean": "to read, recite"}, "Yaqrau": {"tr": "Yaqraʾu", "say": "yaq-ra-u", "mean": "Reads, is reading", "forms": "Yaqraʾu (he reads) · Taqraʾu (she reads / you read) · Naqraʾu (we read)", "vref": "17:71", "vAr": "فَأُو۟لَـٰٓئِكَ يَقْرَءُونَ كِتَـٰبَهُمْ", "vEn": "Those will read their record.", "vk": "R", "root": "ق ر أ", "rootTr": "q-r-ʾ", "rootMean": "to read, recite"}, "Li-Naqra": {"tr": "Li-naqraʾa", "say": "li-naq-ra-a", "mean": "So that we may read", "forms": "Naqraʾu (we read) · Li-naqraʾa (so we may read) · Iqraʾ (read!)", "vref": "17:93", "vAr": "حَتَّىٰ تُنَزِّلَ عَلَيْنَا كِتَـٰبًۭا نَّقْرَؤُهُۥ", "vEn": "Until you send down to us a book we can read.", "vk": "R", "root": "ق ر أ", "rootTr": "q-r-ʾ", "rootMean": "to read, recite"}};
+const MEAN={"Fataha": "\"He opened\": the root of Fatiha, Fath and Miftah", "Idraak": "Comprehension: grasping something fully", "Mashq": "Practice", "Tibyan": "A clarification of all things", "Waseela": "A means, a way to reach something", "Dawam": "Constancy, continuing", "Aneeb": "One who turns back to God", "Muyasir": "One who makes things easy", "Qarb": "Nearness", "Habl": "Rope: \"hold fast to the rope of Allah\"", "Musahil": "One who makes easy", "Tarseel": "Sending, transmission (Urdu)", "Rashada": "Right guidance", "Qara'a": "\"He read\": the root of Quran", "Yaqrau": "\"He is reading\"", "Li-Naqra": "\"So that we may read\""};
 const FORM="https://docs.google.com/forms/d/e/1FAIpQLSfXtgWsyVU9VU-5-1RdH0oSzPcCsjCF-jQqjWA5vDYMIhXcwA/formResponse",ENTRY="entry.1738091665";
-async function sendForm(){const fd=new URLSearchParams();fd.append(ENTRY,JSON.stringify(payload()));await fetch(FORM,{method:'POST',mode:'no-cors',body:fd})}
-$('submit').addEventListener('click',async()=>{const b=$('submit');b.disabled=true;
- try{await sendForm();A.sentFinal=true;keep();fb('Sent! Thank you for helping.',1);b.textContent='Sent ✓'}
- catch(e){b.disabled=false;fb('Could not send. Check your internet connection and try again.',0)}});
+const SETS=10,PER=4;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuf=o=>{o=o.slice();for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}return o};
+const OPT={lang:['Urdu','Hindi','Bengali','Uzbek','Tajik','Malay or Indonesian','Turkish','Arabic','English','Other'],
+ region:['Pakistan','India','Bangladesh','Central Asia','Southeast Asia','Gulf','UK or Europe','North America','Other'],
+ level:["I can read the script but don't understand","I understand a little","I understand most","I can't read the script"]};
+const DOES=[['learn','Learn to understand the Arabic of the Quran'],['recite','Read or listen to Quran recitation'],['prayer','Prayer times or Qibla'],['dua','Duas and daily adhkar'],['general','General Islamic knowledge or stories']];
+const SAY=[['easy','Easy'],['ok','OK'],['hard','Hard']];
 
-const show=()=>{let v=(location.hash||'#survey').slice(1);if(!owner||!['survey','names','method','results','manage','hidden'].includes(v))v='survey';
- const vv=v==='hidden'?'manage':v;
- for(const s of document.querySelectorAll('.view'))s.classList.toggle('on',s.id==='v-'+vv);
- for(const a of document.querySelectorAll('.tabs a')){if(a.dataset.v===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
- $('tbar').style.display=v==='survey'?'':'none'};
-addEventListener('hashchange',show);
+/* balanced best/worst design: each name shown about equally often, pairs spread out */
+function design(names,k){
+ const cnt=Object.fromEntries(names.map(n=>[n,0])),pair=new Set(),key=(a,b)=>a<b?a+'|'+b:b+'|'+a,out=[];
+ for(let s=0;s<k;s++){const pick=[];
+  for(let p=0;p<PER;p++){let best=null,bs=1e9;
+   for(const n of shuf(names)){if(pick.includes(n))continue;const sc=cnt[n]*100+pick.filter(m=>pair.has(key(n,m))).length*10+(out.length&&out[out.length-1].includes(n)?5:0);if(sc<bs){bs=sc;best=n}}
+   pick.push(best)}
+  for(const n of pick)cnt[n]++;for(let i=0;i<PER;i++)for(let j=i+1;j<PER;j++)pair.add(key(pick[i],pick[j]));
+  out.push(shuf(pick))}
+ return out}
 
-let fS='',fL='';const ord={S:0,R:1,O:2,C:3,G:4,X:5};
-function catalogue(){
- const cnt={};for(const d of C)cnt[d[3]]=(cnt[d[3]]||0)+1;
- $('stats').innerHTML=`<div class="stat"><b>${C.length}</b><span>names explored</span></div>`+['S','R','C','G','X'].map(k=>`<div class="stat"><b>${cnt[k]||0}</b><span>${STS[k].toLowerCase()}</span></div>`).join('');
- $('fStatus').innerHTML=[['','All statuses'],...Object.entries(STS)].map(([k,v])=>`<button type="button" class="ch" data-fs="${k}" aria-pressed="${k===''}">${esc(v)}</button>`).join('');
- $('fLane').innerHTML=[['','All lanes'],...Object.entries(LANES)].map(([k,v])=>`<button type="button" class="ch" data-fl="${k}" aria-pressed="${k===''}">${esc(v)}</button>`).join('');
- $('wts').innerHTML=W.map(([n,w])=>`<div class="wrow"><span>${n}</span><i><s style="width:${w*5}%"></s></i><em>${w}%</em></div>`).join('');
- $('lanesTxt').textContent=Object.values(LANES).join(' · ');table();
+const STEPS=['intro','blind0','blind1',...Array.from({length:SETS},(_,i)=>'md'+i),'about','recall','end'];
+const fresh=()=>({v:2,rid:Math.random().toString(36).slice(2,10)+Date.now().toString(36),step:0,start:Date.now(),
+ blind:shuf(NAMES).slice(0,2).map(n=>({n,does:'',say:''})),doesOrder:shuf(DOES.map(d=>d[0])),
+ sets:design(NAMES,SETS).map(s=>({s,b:'',w:''})),info:[],lang:'',region:'',level:'',recall:'',why:'',reject:'',suggest:'',sent:{}});
+let A=fresh();
+try{const s=JSON.parse(localStorage.getItem('qnV2')||'null');
+ if(s&&s.v===2&&Array.isArray(s.sets)&&s.sets.length===SETS&&s.sets.every(x=>x.s.every(n=>NAMES.includes(n))))A=s}catch(e){}
+const keep=()=>{try{localStorage.setItem('qnV2',JSON.stringify(A))}catch(e){}};
+
+/* speech: Arabic voice when the device has one */
+let VOICE=null;
+const pickVoice=()=>{try{const v=speechSynthesis.getVoices();VOICE=v.find(x=>/^ar/i.test(x.lang))||null}catch(e){}};
+if('speechSynthesis' in window){pickVoice();speechSynthesis.onvoiceschanged=()=>{pickVoice();paint()}}
+const speak=n=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(AR[n]||n);u.lang=VOICE?VOICE.lang:'ar-SA';if(VOICE)u.voice=VOICE;u.rate=.8;speechSynthesis.speak(u)}catch(e){}};
+const SPK='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 010 7M19 5a10 10 0 010 14"/></svg>';
+const UP='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v11M15 5.9L14 10h5.8a2 2 0 012 2.3l-1.4 7A2 2 0 0118.4 21H7V10l4-8a3 3 0 013 3.9z"/></svg>';
+const DN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 14V3M9 18.1L10 14H4.2a2 2 0 01-2-2.3l1.4-7A2 2 0 015.6 3H17v11l-4 8a3 3 0 01-3-3.9z"/></svg>';
+
+const lat=n=>n;
+const bare=n=>{const c=CARD[n]||{};return `<div class="nmb"><div class="tx">${AR[n]?`<span class="arw" lang="ar" dir="rtl">${esc(AR[n])}</span>`:''}<span class="lat">${esc(lat(n))}</span>${c.say?`<span class="say">say: ${esc(c.say)}</span>`:''}</div>${VOICE&&AR[n]?`<button type="button" class="spk" data-spk="${esc(n)}" aria-label="Hear ${esc(lat(n))}">${SPK}</button>`:''}</div>`};
+const detail=n=>{const c=CARD[n]||{};
+ const rt=c.root?`<div><span class="k">Three-letter root</span><span class="ra" lang="ar" dir="rtl">${c.root.split(' ').map(x=>`<span>${esc(x)}</span>`).join('')}</span>${esc(c.rootTr||'')}${c.rootMean?` · ${esc(c.rootMean)}`:''}</div>`:'';
+ const vs=c.vref?`<div><span class="k">${c.vk==='Q'?'In the Quran':'Same root in the Quran'} · ${esc(c.vref)}</span><span class="va" lang="ar" dir="rtl">${esc(c.vAr||'')}</span><span class="ve">“${esc(c.vEn||'')}”</span></div>`:(c.orig?`<div><span class="k">Origin</span>${esc(c.orig)}</div>`:'');
+ return `<div class="det"><div class="mn">${esc(c.mean||MEAN[n]||'')}</div>${c.forms?`<div>${esc(c.forms)}</div>`:''}${rt}${vs}</div>`};
+
+let OPEN=new Set();
+const stepName=()=>STEPS[A.step];
+function show(id){for(const s of document.querySelectorAll('.st'))s.classList.toggle('on',s.id===id);}
+function ready(){const st=stepName();
+ if(st.startsWith('blind')){const b=A.blind[+st.slice(5)];return !!(b.does&&b.say)}
+ if(st.startsWith('md')){const x=A.sets[+st.slice(2)];return !!(x.b&&x.w&&x.b!==x.w)}
+ if(st==='about')return !!(A.lang&&A.region&&A.level);
+ return true}
+function paint(){
+ const st=stepName(),last=STEPS.length-1;
+ $('pf').style.width=(A.step/last*100)+'%';$('pill').textContent=Math.round(A.step/last*100)+'%';
+ $('back').disabled=A.step===0||st==='end';
+ const nx=$('next');
+ if(st==='intro'){show('s-intro');nx.textContent='Start'}
+ else if(st.startsWith('blind')){const i=+st.slice(5),b=A.blind[i];show('s-blind');
+  $('blindK').textContent=`First impression ${i+1} of 2`;$('blindName').innerHTML=bare(b.n);$('blindN1').textContent=lat(b.n);
+  const ord=[...A.doesOrder.map(k=>DOES.find(d=>d[0]===k)),['none',"No idea"]];
+  $('blindDoes').innerHTML=ord.map(([k,t])=>`<button type="button" class="opt" data-does="${k}" aria-pressed="${b.does===k}">${esc(t)}</button>`).join('');
+  $('blindSay').innerHTML=SAY.map(([k,t])=>`<button type="button" class="opt" data-say="${k}" aria-pressed="${b.say===k}">${t}</button>`).join('');
+  nx.textContent='Next'}
+ else if(st.startsWith('md')){const i=+st.slice(2),x=A.sets[i];show('s-md');
+  $('mdK').textContent=`Group ${i+1} of ${SETS}`;
+  $('cards').innerHTML=x.s.map(n=>`<div class="nc${x.b===n?' best':''}${x.w===n?' worst':''}"><div class="row">${bare(n)}<div class="vote"><button type="button" class="vb up" data-b="${esc(n)}" aria-pressed="${x.b===n}" aria-label="Best: ${esc(lat(n))}">${UP}</button><button type="button" class="vb dn" data-w="${esc(n)}" aria-pressed="${x.w===n}" aria-label="Worst: ${esc(lat(n))}">${DN}</button></div></div><button type="button" class="more" data-more="${esc(n)}" aria-expanded="${OPEN.has(n)}">${OPEN.has(n)?'Hide meaning ▲':'What it means ▼'}</button>${OPEN.has(n)?detail(n):''}</div>`).join('');
+  nx.textContent=i===SETS-1?'Finish groups':'Next'}
+ else if(st==='about'){show('s-about');for(const el of document.querySelectorAll('[data-k]')){const k=el.dataset.k;el.innerHTML=OPT[k].map(o=>`<button type="button" class="opt" data-o="${esc(o)}" aria-pressed="${A[k]===o}">${esc(o)}</button>`).join('')}nx.textContent='Next'}
+ else if(st==='recall'){show('s-recall');if(document.activeElement!==$('recall'))$('recall').value=A.recall;nx.textContent=A.recall.trim()?'Next':"I don't remember any"}
+ else if(st==='end'){show('s-end');
+  const sc=myScores();$('mine').innerHTML=sc.slice(0,3).map((r,i)=>`<li><b>${i+1}</b><span>${esc(lat(r.n))}</span>${AR[r.n]?`<i lang="ar" dir="rtl">${esc(AR[r.n])}</i>`:''}</li>`).join('');
+  for(const el of document.querySelectorAll('[data-t]'))if(document.activeElement!==el)el.value=A[el.dataset.t]||'';
+  nx.textContent=A.sent.final?'Sent ✓':'Send comments';nx.disabled=!!A.sent.final;return}
+ nx.disabled=!ready();
 }
-function table(){const q=$('q').value.trim().toLowerCase();
- const rows=C.filter(d=>(!fS||d[3]===fS)&&(!fL||d[2]===fL)&&(!q||(d[0]+' '+d[1]+' '+d[5]).toLowerCase().includes(q))).sort((a,b)=>ord[a[3]]-ord[b[3]]||(b[4]??-1)-(a[4]??-1)||a[0].localeCompare(b[0]));
- $('cnt2').textContent=`Showing ${rows.length} of ${C.length}`;
- $('tb').innerHTML=rows.map(d=>`<tr><td class="n" data-l="Name">${esc(d[0])}</td><td data-l="Meaning">${esc(d[1])}</td><td data-l="Status"><span class="st s${d[3]}">${STS[d[3]]}</span></td><td data-l="Score">${d[4]==null?'<span class="note">–</span>':`<span class="sc"><i><s style="width:${d[4]}%"></s></i>${d[4]}</span>`}</td><td data-l="Lane">${esc(LANES[d[2]])}</td><td data-l="Why">${esc(d[5])}</td></tr>`).join('')}
-$('v-names').addEventListener('click',e=>{const b=e.target.closest('[data-fs],[data-fl]');if(!b)return;
- if(b.dataset.fs!==undefined){fS=b.dataset.fs;for(const x of document.querySelectorAll('[data-fs]'))x.setAttribute('aria-pressed',x===b)}else{fL=b.dataset.fl;for(const x of document.querySelectorAll('[data-fl]'))x.setAttribute('aria-pressed',x===b)}table()});
-$('q').addEventListener('input',table);
+function myScores(){const s={};for(const n of NAMES)s[n]={n,v:0,a:0};for(const x of A.sets){for(const n of x.s)s[n].a++;if(x.b)s[x.b].v++;if(x.w)s[x.w].v--}
+ return Object.values(s).sort((a,b)=>b.v/b.a-a.v/a.a||Math.random()-.5)}
 
-let RES=[],rl='';
-function results(){const t=setTimeout(()=>{$('rnote').textContent='Responses could not be loaded yet.'},10000);
- db.collection('responses').onSnapshot(s=>{clearTimeout(t);RES=s.docs.map(d=>d.data()).filter(Boolean);drawRes()},()=>{clearTimeout(t);$('rnote').textContent='Responses could not be loaded.'})}
-$('rLang').addEventListener('click',e=>{const b=e.target.closest('[data-rl]');if(!b)return;rl=b.dataset.rl;drawRes()});
-function drawRes(){
- const langs=[...new Set(RES.map(r=>r.lang).filter(Boolean))];
- $('rLang').innerHTML=[['','All languages'],...langs.map(l=>[l,l])].map(([k,v])=>`<button type="button" class="ch" data-rl="${esc(k)}" aria-pressed="${rl===k}">${esc(v)}</button>`).join('');
- const R=RES.filter(r=>!rl||r.lang===rl),fin=R.filter(r=>r.done);
- $('rstats').innerHTML=`<div class="stat"><b>${R.length}</b><span>responses</span></div><div class="stat"><b>${fin.length}</b><span>finished every round</span></div><div class="stat"><b>${R.reduce((s,r)=>s+(Array.isArray(r.picks)?r.picks.length:0),0)}</b><span>picks made</span></div>`;
- const w={},p={},cw={};
- for(const r of R){for(const x of (Array.isArray(r.picks)?r.picks:[])){if(!Array.isArray(x))continue;w[x[0]]=(w[x[0]]||0)+1;p[x[0]]=(p[x[0]]||0)+1;p[x[1]]=(p[x[1]]||0)+1}if(r.done&&r.champ)cw[r.champ]=(cw[r.champ]||0)+1}
- const rows=Object.keys(p).map(n=>({n,w:w[n]||0,p:p[n],c:cw[n]||0,r:(w[n]||0)/p[n]}));if(!rl){WR={};for(const x of rows)WR[x.n]=x;if($('v-manage').classList.contains('on'))mdraw()}
- rows.sort((a,b)=>b.c-a.c||b.r-a.r||b.p-a.p);
- $('rtb').innerHTML=rows.length?rows.map(x=>`<tr><td class="n" data-l="Name">${esc(x.n)}${HID.has(x.n)?' <span class="st sX">hidden</span>':''}</td><td class="r" data-l="Win rate"><span class="sc"><i><s style="width:${Math.round(x.r*100)}%"></s></i>${Math.round(x.r*100)}%</span></td><td class="r" data-l="Won">${x.w}</td><td class="r" data-l="Played">${x.p}</td><td class="r" data-l="Overall winner">${x.c||''}</td></tr>`).join(''):'<tr><td colspan="5" class="note">No responses yet. Share the link and check back.</td></tr>';
- const cs=Object.entries(cw).sort((a,b)=>b[1]-a[1]);
- $('rWin').innerHTML=cs.length?cs.map(([n,c])=>`<p class="assoc"><b>${esc(n)}</b>: ${c} ${c===1?'person':'people'}</p>`).join(''):'<p class="note">No finished responses yet.</p>';
- const tally=a=>{const c={};for(const x of a)if(x)c[x]=(c[x]||0)+1;return Object.entries(c).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`${esc(k)} (${v})`).join(', ')||'–'};
- $('rWho').innerHTML=`<p class="assoc"><b>Language</b>: ${tally(RES.map(r=>r.lang))}</p><p class="assoc"><b>Region</b>: ${tally(RES.map(r=>r.region))}</p><p class="assoc"><b>Arabic script</b>: ${tally(RES.map(r=>r.script))}</p>`;
- const say=k=>R.filter(r=>r[k]).map(r=>`${esc(r[k])}${r.champ?` <span class="note">(${esc(r.champ)})</span>`:''}`).join(' · ')||'–';
- $('rText').innerHTML=`<p class="assoc"><b>Why their winner</b>: ${say('why')}</p><p class="assoc"><b>Felt wrong</b>: ${say('veto')}</p><p class="assoc"><b>Own suggestions</b>: ${say('suggest')}</p>`;
-}
-$('copyAll').addEventListener('click',async()=>{const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';
- const head=['at','lang','region','script','finished','winner','top5','why','felt wrong','suggestion','picks'];
- const lines=RES.map(r=>[r.at,r.lang,r.region,r.script,r.done?'yes':'no',r.champ,(r.top5||[]).join('; '),r.why,r.veto,r.suggest,(r.picks||[]).map(x=>x[0]+'>'+x[1]).join('; ')].map(q).join(','));
- try{await navigator.clipboard.writeText([head.map(q).join(','),...lines].join('\n'));$('copyMsg').textContent=`Copied ${RES.length} responses.`}catch(e){$('copyMsg').textContent='Copy was blocked by the browser.'}});
+/* recall matching: lenient on spelling */
+const normL=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z]/g,'').replace(/ee/g,'i').replace(/oo/g,'u').replace(/aa/g,'a').replace(/(.)\1/g,'$1');
+const normA=s=>s.replace(/[ً-ٰٟۖ-ۭـ]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ی/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/[^؀-ۿ]/g,'');
+const lev=(a,b)=>{const m=a.length,n=b.length;let p=Array.from({length:n+1},(_,j)=>j);for(let i=1;i<=m;i++){const c=[i];for(let j=1;j<=n;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[n]};
+function recalled(txt){const raw=txt.split(/[\s,;\/\n.]+/).filter(Boolean),cand=new Set(raw);for(let i=0;i<raw.length-1;i++)cand.add(raw[i]+raw[i+1]);
+ const out=new Set();
+ for(const c of cand){const cl=normL(c),ca=normA(c);let best=null,br=9;
+  for(const n of NAMES){
+   if(cl.length>=3)for(const t of new Set([n,(CARD[n]&&CARD[n].tr||n).replace(/\(.*?\)/g,'')].map(normL))){const d=lev(cl,t);if(d<=Math.max(1,Math.floor(t.length*.25))&&d/t.length<br){br=d/t.length;best=n}}
+   const Ar=AR[n]?normA(AR[n]):'';if(ca.length>=2&&Ar){const d=lev(ca,Ar);if(d<=Math.floor(Ar.length*.25)&&d/Ar.length<br){br=d/Ar.length;best=n}}}
+  if(best)out.add(best)}
+ return NAMES.filter(n=>out.has(n))}
 
-let WR={},DRAFT=null,mF='all',mS='root';const OPEN=new Set();
-const pI=n=>INFO[n]&&INFO[n].pl?INFO[n].pl[1]:0, iI=n=>INFO[n]&&INFO[n].io?INFO[n].io[1]:0;
-const crowd=n=>Math.max(pI(n),iI(n));
-const lvl=k=>k>=5?'r':k>0?'o':'g';
-function chips(n){const x=INFO[n]||{},c=[];
- const rk=ROOT[n];if(rk&&!rk.includes(':'))c.push(`<span class="cp">Root <bdi lang="ar" dir="rtl" style="font-family:var(--font-ar);font-size:14px">${esc([...rk].join(' '))}</bdi></span>`);
- if(x.st)c.push(`<span class="cp">${esc(STS[x.st]||x.st)}</span>`);
- if(x.lane)c.push(`<span class="cp">${esc(LANES[x.lane]||x.lane)}</span>`);
- if(x.pl)c.push(`<span class="cp ${lvl(x.pl[1])}" title="Google Play Pakistan: apps with the word in their title (Islamic ones in brackets)">Play ${x.pl[1]} apps (${x.pl[2]} Islamic)</span>`);
- if(x.io)c.push(`<span class="cp ${lvl(x.io[1])}" title="App Store US: apps with the word in their title (Islamic ones in brackets)">App Store ${x.io[1]} apps (${x.io[2]} Islamic)</span>`);
- else c.push('<span class="cp">App Store: pending</span>');
- if(crowd(n)>=5)c.push('<span class="cp r">Crowded</span>');
- const wb=WEB[n];c.push(wb?`<span class="cp ${WV[wb.v][0]}">${WV[wb.v][1]}</span>`:'<span class="cp">Web: not searched</span>');
- if(x.w)c.push('<span class="cp o">On watch list</span>');
- return `<div class="chips">${c.join('')}</div>`}
-function det(n){const x=INFO[n]||{},b=[];
- b.push(`<div class="mbox"><h4>Our assessment</h4><p><b>${esc(STS[x.st]||'Not scored')}</b>${x.sc!=null?` · score ${x.sc}/100`:''}${x.lane?` · ${esc(LANES[x.lane]||'')}`:''}</p>${x.why?`<p>${esc(x.why)}</p>`:''}${x.w?'<p>On the watch list: kept, but other Islamic apps already use the word.</p>':''}</div>`);
- if(x.sub)b.push(`<div class="mbox"><h4>Scorecard (1–5)</h4>${W.map(([l],i)=>`<div class="sbar"><span>${esc(l)}</span><i><s style="width:${x.sub[i]*20}%"></s></i><em>${x.sub[i]}</em></div>`).join('')}<p class="note">Saturation and Association risk: 5 = clean.</p></div>`);
- const store=(t,v,extra)=>v?`<div class="mbox"><h4>${t}</h4><p><b>${v[2]}</b> Islamic ${v[2]===1?'app':'apps'} with the word in the title · <b>${v[1]}</b> apps with it in all · ${v[0]} results checked</p>${v[3]?`<p>Top matches: ${esc(v[3])}</p>`:''}${extra||''}</div>`:'';
- b.push(store('Google Play, Pakistan (7 Dec)',x.pl,`<p>${x.pl&&x.pl[1]>=5?'<b>Crowded</b>: 5 or more apps use the name.':'Below the crowding line of 5 apps.'}</p>`));
- b.push(x.io?store('App Store, US (7 Dec)',x.io,x.io[4]?`<p>Most-rated app with the word: ${esc(x.io[4])}</p>`:''):'<div class="mbox"><h4>App Store, US</h4><p class="note">Not collected yet.</p></div>');
- const wb=WEB[n];b.push(`<div class="mbox"><h4>Web search (7 Dec)</h4>${wb?`<p><b>${WV[wb.v][1].replace('Web: ','')}</b>: ${esc(wb.n)}</p>${wb.d?`<p class="note">Sites using the name: ${esc(wb.d)}</p>`:''}`:'<p class="note">Not searched yet.</p>'}</div>`);
- if(x.sh)b.push(`<div class="mbox"><h4>Spellings checked (5 Dec)</h4><p class="note">For each spelling: all apps with it in the title / Islamic ones</p><p><b>Play (PK):</b> ${esc(x.sh[0])}</p><p><b>App Store (US):</b> ${esc(x.sh[1])}</p><p><b>Biggest app with the name:</b> ${esc(x.sh[2])}</p></div>`);
- return `<div class="mdet">${b.join('')}</div>`}
-const draft=()=>DRAFT||HID;
-const edit=()=>DRAFT||(DRAFT=new Set(HID));
-const changes=()=>DRAFT?ALL.filter(n=>DRAFT.has(n)!==HID.has(n)).length:0;
-function mrows(){const q=$('mq').value.trim().toLowerCase(),H=draft();
- let r=ALL.filter(n=>(mF==='all'||(mF==='webH'?WEB[n]&&WEB[n].v==='H':mF==='webM'?WEB[n]&&WEB[n].v==='M':mF==='crowd'?crowd(n)>=5:mF==='watch'?INFO[n]&&INFO[n].w:(mF==='on')===!H.has(n)))&&(!q||(n+' '+MEAN[n]+' '+(RF[n]||'')+' '+(AR[n]||'')+' '+((INFO[n]||{}).why||'')+' '+(LANES[(INFO[n]||{}).lane]||'')).toLowerCase().includes(q)));
- const wr=n=>WR[n]?WR[n].r:-1;
- r.sort(mS==='root'?(a,b)=>{const ka=ROOT[a]||'',kb=ROOT[b]||'',ga=RCNT[ka]>1,gb=RCNT[kb]>1;if(ga!==gb)return ga?-1:1;if(ga)return RCNT[kb]-RCNT[ka]||ka.localeCompare(kb,'ar')||a.localeCompare(b);return rkind(ka)-rkind(kb)||ka.localeCompare(kb,'ar')||a.localeCompare(b)}:mS==='crowd'?(a,b)=>crowd(b)-crowd(a)||pI(b)-pI(a):mS==='score'?(a,b)=>(SCORE[b]??-1)-(SCORE[a]??-1):mS==='win'?(a,b)=>wr(b)-wr(a):(a,b)=>a.localeCompare(b));return r}
-function mdraw(){const H=draft(),r=mrows(),on=ALL.length-H.size;
- $('mstats').innerHTML=`<div class="stat"><b>${on}</b><span>shown to respondents</span></div><div class="stat"><b>${H.size}</b><span>hidden</span></div><div class="stat"><b>${ALL.length}</b><span>names in total</span></div><div class="stat"><b>${ALL.filter(n=>crowd(n)>=5).length}</b><span>crowded in a store</span></div><div class="stat"><b>${ALL.filter(n=>WEB[n]&&WEB[n].v==='H').length}</b><span>web conflicts</span></div>`;
- $('mkey').hidden=false;
- $('mf').innerHTML=[['all','All'],['crowd','Crowded'],['webH','Web conflict'],['webM','Web: check'],['watch','Watch list']].map(([k,v])=>`<button type="button" class="ch" data-mf="${k}" aria-pressed="${mF===k}">${v}</button>`).join(' ');
- $('mSort').innerHTML='<span class="note">Sort:</span>'+[['root','Root and origin'],['az','A–Z'],['score','Our score'],['win','Survey win rate'],['crowd','Store crowding']].map(([k,v])=>`<button type="button" class="ch" data-ms="${k}" aria-pressed="${mS===k}">${v}</button>`).join('');
- $('mcnt').textContent=`Showing ${r.length} of ${ALL.length}`;
- const rowsOf=arr=>{let lastH='';return arr.map(n=>{let hd='';if(mS==='root'){const k=ROOT[n]||'',g=RCNT[k]>1,h=g?'g'+k:'k'+rkind(k);if(h!==lastH){lastH=h;hd=g?`<div class="rgh"><b lang="${k.includes(':')?'en':'ar'}" dir="${k.includes(':')?'ltr':'rtl'}">${esc(k.includes(':')?rlabel(k):[...k].join(' '))}</b><span>${k.includes(':')?'':esc(GL[k]||'')+' · '}${RCNT[k]} names</span></div>`:`<div class="rgh"><b>${KINDS[rkind(k)]}</b></div>`}}const off=H.has(n),d=off!==HID.has(n),w=WR[n];
-  const row=`<div class="mrow${off?' off':''}${d?' dirty':''}${OPEN.has(n)?' open':''}" data-row="${esc(n)}"><div class="mhd"><label><input type="checkbox" data-mn="${esc(n)}" ${off?'':'checked'} aria-label="Show ${esc(n)} to respondents"></label><div><div class="mn2">${esc(n)}${AR[n]?`<i lang="ar">${esc(AR[n])}</i>`:''}</div><div class="mm">${esc(MEAN[n])}${rf(n)}</div>${chips(n)}</div><div class="mx">${SCORE[n]!=null?`Score <b>${SCORE[n]}</b><br>`:''}${w?`Win <b>${Math.round(w.r*100)}%</b> of ${w.p}`:'No votes yet'}</div><button type="button" class="mtog" data-tog="${esc(n)}" aria-expanded="${OPEN.has(n)}" aria-label="Details for ${esc(n)}">⌄</button></div>${OPEN.has(n)?det(n):''}</div>`;return hd+row}).join('')};
- const rS=r.filter(n=>!H.has(n)),rH=r.filter(n=>H.has(n));
- const HO=location.hash==='#hidden';$('mtitle').textContent=HO?'Hidden names':'Manage the survey list';$('hidN').textContent=`(${H.size})`;
- $('mlist').innerHTML=HO?(rH.length?rowsOf(rH):'<p class="note">No hidden names match.</p>'):(rS.length?`<div class="lsh">Shown to respondents <span>${rS.length}</span></div>`+rowsOf(rS):'<p class="note">No shown names match.</p>');
- const c=changes(),left=ALL.length-H.size;
- $('sbt').textContent=left<2?'At least 2 names must stay ticked.':`${c} unsaved ${c===1?'change':'changes'} · ${left} names will be shown`;
- $('mSave').disabled=left<2||!c;$('savebar').classList.toggle('show',c>0)}
-$('mlist').addEventListener('change',e=>{const x=e.target.closest('[data-mn]');if(!x)return;const H=edit();x.checked?H.delete(x.dataset.mn):H.add(x.dataset.mn);mdraw()});
-$('mlist').addEventListener('click',e=>{const b=e.target.closest('[data-tog]');if(!b)return;const n=b.dataset.tog;OPEN.has(n)?OPEN.delete(n):OPEN.add(n);mdraw()});
-$('v-manage').addEventListener('click',e=>{const f=e.target.closest('[data-mf]'),s=e.target.closest('[data-ms]');if(f){mF=f.dataset.mf;mdraw()}if(s){mS=s.dataset.ms;mdraw()}});
-$('mq').addEventListener('input',mdraw);
-$('mAll').addEventListener('click',()=>{const H=edit();for(const n of mrows())H.delete(n);mdraw()});
-$('mNone').addEventListener('click',()=>{const H=edit();for(const n of mrows())H.add(n);mdraw()});
-$('mUndo').addEventListener('click',()=>{DRAFT=null;mdraw()});
-let cfgV=null;
-$('mSave').addEventListener('click',async()=>{if(!db){fb('Saving needs the claude.ai page; it isn\'t available here.',0);return}
- const H=draft();if(ALL.length-H.size<2)return;$('mSave').disabled=true;
- try{await db.doc('config/survey').set({hidden:ALL.filter(n=>H.has(n)),at:new Date().toISOString()});DRAFT=null;fb('Saved. Respondents now see '+(ALL.length-H.size)+' names.',1)}
- catch(e){fb('Could not save: '+(e&&e.message||'error'),0);$('mSave').disabled=false}});
-addEventListener('hashchange',()=>{if((location.hash==='#manage'||location.hash==='#hidden')&&owner)mdraw();$('savebar').classList.toggle('show',(location.hash==='#manage'||location.hash==='#hidden')&&changes()>0)});
-function config(){db.doc('config/survey').onSnapshot(s=>{const x=s&&s.exists?s.data():null,h=x&&Array.isArray(x.hidden)?x.hidden.filter(n=>typeof n==='string'&&ALLSET.has(n)):[];
- if(ALL.length-h.length<2)return;HID=new Set(h);applyHidden();if(owner){if(location.hash==='#manage'||location.hash==='#hidden')mdraw();if(RES.length)drawRes()}},()=>{})}
-render(false);show();
-(async()=>{
- const [d,u]=await Promise.all([window.claude?.use?.('db'),window.claude?.use?.('user')]).catch(()=>[null,null]);
- db=d||null;
- if(u){try{uid=await u.id()}catch(e){}try{owner=!!(await u.isOwner())}catch(e){}}
- if(db&&uid){$('saveInfo').textContent='About 10 minutes. You\'re signed in, so your picks are saved as you go and you can finish later on any device.';
-  if(!A.picks.length){try{const s=await db.doc('responses/'+uid).get();if(s.exists){const x=s.data();if(Array.isArray(x.picks)&&x.picks.length){
-   const seen=new Set();for(const [a,b] of x.picks){seen.add(a);seen.add(b)}
-   const rest=A.order.filter(n=>!seen.has(n)),played=[...seen].filter(n=>n!==x.champ);A.order=[x.champ,...played,...rest];
-   A.picks=x.picks.map((p,i)=>[p[0],p[1],i?x.picks[i-1][0]:p[1],'L']);A.champ=x.champ;A.side='L';A.next=1+played.length;
-   Object.assign(A,{lang:x.lang||A.lang,region:x.region||A.region,script:x.script||A.script,why:x.why||'',veto:x.veto||'',suggest:x.suggest||'',started:true});N=A.order.length;applyHidden();keep();render(true);fb('Welcome back! Your earlier picks are loaded.',1)}}}catch(e){}}}
- else $('saveInfo').textContent='About 10 minutes. Progress is kept on this device. Answers can\'t be sent to the survey without a claude.ai sign-in, so at the end you\'ll get a button to copy them and send them by message.';
- if(db)config();
- if(owner){$('nav').hidden=false;catalogue();if(db)results();show();mdraw()}
-})();
-}
+const payload=()=>({v:2,rid:A.rid,lang:A.lang,region:A.region,level:A.level,names:NAMES,
+ blind:A.blind,sets:A.sets.map(x=>({s:x.s,b:x.b,w:x.w})),info:A.info,recall:A.recall,recalled:recalled(A.recall),
+ why:A.why,reject:A.reject,suggest:A.suggest,stage:stepName(),secs:Math.round((Date.now()-A.start)/1000),at:new Date().toISOString()});
+async function send(tag){const fd=new URLSearchParams();fd.append(ENTRY,JSON.stringify(payload()));await fetch(FORM,{method:'POST',mode:'no-cors',body:fd});A.sent[tag]=true;keep()}
+let tT=0;const toast=t=>{$('toast').textContent=t;$('toast').classList.add('show');clearTimeout(tT);tT=setTimeout(()=>$('toast').classList.remove('show'),2200)};
+
+document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;const st=stepName();
+ if(t.dataset.spk){speak(t.dataset.spk);return}
+ if(t.dataset.more){const n=t.dataset.more;if(OPEN.has(n))OPEN.delete(n);else{OPEN.add(n);if(!A.info.includes(n))A.info.push(n);keep()}paint();return}
+ if(t.dataset.does&&st.startsWith('blind')){A.blind[+st.slice(5)].does=t.dataset.does;keep();paint();return}
+ if(t.dataset.say&&st.startsWith('blind')){A.blind[+st.slice(5)].say=t.dataset.say;keep();paint();return}
+ if((t.dataset.b||t.dataset.w)&&st.startsWith('md')){const x=A.sets[+st.slice(2)];
+  if(t.dataset.b){const n=t.dataset.b;x.b=x.b===n?'':n;if(x.w===n)x.w=''}else{const n=t.dataset.w;x.w=x.w===n?'':n;if(x.b===n)x.b=''}
+  keep();paint();return}
+ if(t.dataset.o){const k=t.closest('[data-k]').dataset.k;A[k]=A[k]===t.dataset.o?'':t.dataset.o;keep();paint();return}
+});
+document.addEventListener('input',e=>{const el=e.target;if(el.id==='recall'){A.recall=el.value;keep();$('next').textContent=A.recall.trim()?'Next':"I don't remember any"}else if(el.dataset.t){A[el.dataset.t]=el.value;keep()}});
+$('back').addEventListener('click',()=>{if(A.step>0&&stepName()!=='end'){A.step--;OPEN.clear();keep();paint();scrollTo(0,0)}});
+$('next').addEventListener('click',async()=>{const st=stepName(),nx=$('next');
+ if(st==='end'){nx.disabled=true;$('endErr').textContent='';try{await send('final');toast('Thank you!');paint()}catch(e){nx.disabled=false;$('endErr').textContent='Could not send. Check your connection and try again.'}return}
+ if(!ready()){return}
+ if(st==='intro'&&!A.started){A.started=true;A.start=Date.now()}
+ A.step++;OPEN.clear();keep();paint();scrollTo(0,0);
+ const now=stepName();
+ if(now==='about'&&!A.sent.md)send('md').catch(()=>{});
+ if(now==='end'&&!A.sent.core)send('core').catch(()=>{A.sent.core=false});
+ if(st.startsWith('md')&&+st.slice(2)===Math.floor(SETS/2)-1)toast('Halfway there!');
+});
+paint();
 </script>
 </body>
 </html>
